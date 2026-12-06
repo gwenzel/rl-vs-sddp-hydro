@@ -9,3 +9,6 @@ results/**/traj/
 results/**/scenarios/
 *.aux
 *.log
+
+# slide figures: rebuilt locally by scripts/slide*.py, not committed
+figures/slides/
