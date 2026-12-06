@@ -14,11 +14,10 @@ evaluator. SDDP's dispatch is re-dispatched through the common stage LP exactly 
 curve is its logged validation curve (results/<exp>/<p>/rl_curves.json) plus the points before its first logged one
 (sac-early); its training time excludes validation time and is multiplied by the experiment's re-timing factor
 (sac-time), because the logged runs shared the machine. Run `sddp --workers 1` and `sac-time` alone on the machine
-(other load inflates both clocks, by about 2x when these were first run); SDDP's points carry Julia's compile time (compile_seconds), which the figures add.
+(results/failures.md 24); SDDP's points carry Julia's compile time (compile_seconds), which the figures add.
 The reference in A is the informed DP on the same validation paths; in B, where no DP exists, it is SDDP-informed's
 final (1,500-iteration) policy on the same validation paths. SDDP's bound is measured against the DP optimum (A) or
-the best lower bound found by any run, SDDP or a separate batch-learning SDDP run, BL-SDDP (B; results/bl_sddp/bound_trace.csv keeps only the best bound;
-the BL-SDDP code is not part of this repository),
+the best lower bound found by any run, SDDP or BL-SDDP (B; results/bl_sddp/bound_trace.csv, from scripts/bl_sddp.py),
 because SDDP's own final bound had not converged.
 """
 from __future__ import annotations
@@ -183,7 +182,7 @@ def cmd_collect() -> None:
                 # No DP in B, and the 300 validation paths' mean lies below SDDP's bound (an expected cost), so the
                 # reference is path-matched: SDDP-informed's final policy on the same validation paths.
                 ref, ref_kind = sddp[-1]["val_mean"], "SDDP-informed final policy, same validation paths"
-                # SDDP's final bound had not converged: BL-SDDP (not in this repository) ends 0.3-0.4% above it with
+                # SDDP's final bound had not converged: BL-SDDP (scripts/bl_sddp.py) ends 0.3-0.4% above it with
                 # valid cuts. The bound reference is the highest lower bound found by any run, which is still a
                 # lower bound on the optimum.
                 tr = pd.read_csv(ROOT / "results" / "bl_sddp" / "bound_trace.csv")

@@ -1,0 +1,72 @@
+B pfit SDDP s1: exit 0, 492 s; period 0 every seed 1: 1500 iterations, bound 90154382, 0 replays (0.0 s), 381.9 s
+B pfit SDDP s2: exit 0, 500 s; period 0 every seed 2: 1500 iterations, bound 90122133, 0 replays (0.0 s), 388.4 s
+B pfit SDDP s3: exit 0, 497 s; period 0 every seed 3: 1500 iterations, bound 90208294, 0 replays (0.0 s), 384.9 s
+B pfit BL every 100 s1: exit 0, 481 s; period 100 every seed 1: 479 iterations, bound 90431821, 4 replays (274.8 s), 400.3 s
+B pfit BL every 100 s2: exit 0, 482 s; period 100 every seed 2: 470 iterations, bound 90419047, 4 replays (277.7 s), 400.5 s
+B pfit BL every 100 s3: exit 0, 711 s; period 100 every seed 3: 501 iterations, bound 90469235, 5 replays (481.6 s), 614.4 s
+B pfit BL every 20 s1: exit 0, 545 s; period 20 every seed 1: 241 iterations, bound 90185249, 12 replays (400.3 s), 460.6 s
+B pfit BL every 20 s2: exit 0, 541 s; period 20 every seed 2: 241 iterations, bound 90282212, 12 replays (395.2 s), 455.4 s
+B pfit BL every 20 s3: exit 0, 535 s; period 20 every seed 3: 241 iterations, bound 90021885, 12 replays (387.3 s), 449.6 s
+B pfit BL doubling 10 s1: exit 0, 777 s; period 10 doubling seed 1: 641 iterations, bound 90453680, 7 replays (460.9 s), 663.5 s
+B pfit BL doubling 10 s2: exit 0, 765 s; period 10 doubling seed 2: 641 iterations, bound 90481018, 7 replays (450.4 s), 651.6 s
+B pfit BL doubling 10 s3: exit 0, 748 s; period 10 doubling seed 3: 641 iterations, bound 90535372, 7 replays (443.1 s), 636.4 s
+B p050 SDDP s1: exit 0, 531 s; period 0 every seed 1: 1410 iterations, bound 78178653, 0 replays (0.0 s), 400.4 s
+B p050 SDDP s2: exit 0, 530 s; period 0 every seed 2: 1391 iterations, bound 78158738, 0 replays (0.0 s), 400.3 s
+B p050 SDDP s3: exit 0, 530 s; period 0 every seed 3: 1407 iterations, bound 78198469, 0 replays (0.0 s), 400.4 s
+B p050 BL every 100 s1: exit 0, 497 s; period 100 every seed 1: 433 iterations, bound 78405678, 4 replays (281.5 s), 400.5 s
+B p050 BL every 100 s2: exit 0, 500 s; period 100 every seed 2: 428 iterations, bound 78348344, 4 replays (281.1 s), 401.0 s
+B p050 BL every 100 s3: exit 0, 697 s; period 100 every seed 3: 501 iterations, bound 78400721, 5 replays (449.6 s), 586.3 s
+B p050 BL every 20 s1: exit 0, 493 s; period 20 every seed 1: 241 iterations, bound 78188190, 12 replays (353.3 s), 411.1 s
+B p050 BL every 20 s2: exit 0, 484 s; period 20 every seed 2: 241 iterations, bound 78217223, 12 replays (348.0 s), 404.5 s
+B p050 BL every 20 s3: exit 0, 482 s; period 20 every seed 3: 244 iterations, bound 78275694, 12 replays (343.4 s), 400.3 s
+B p050 BL doubling 10 s1: exit 0, 682 s; period 10 doubling seed 1: 641 iterations, bound 78446374, 7 replays (404.3 s), 578.8 s
+B p050 BL doubling 10 s2: exit 0, 675 s; period 10 doubling seed 2: 641 iterations, bound 78418137, 7 replays (400.0 s), 571.7 s
+B p050 BL doubling 10 s3: exit 0, 659 s; period 10 doubling seed 3: 641 iterations, bound 78463811, 7 replays (382.5 s), 556.3 s
+A p050 SDDP s1: exit 0, 87 s; period 0 every seed 1: 300 iterations, bound 295.84798, 0 replays (0.0 s), 17.3 s
+A p050 SDDP s2: exit 0, 86 s; period 0 every seed 2: 300 iterations, bound 295.84156, 0 replays (0.0 s), 17.6 s
+A p050 SDDP s3: exit 0, 85 s; period 0 every seed 3: 300 iterations, bound 295.85775, 0 replays (0.0 s), 17.0 s
+A p050 BL every 100 s1: exit 0, 94 s; period 100 every seed 1: 201 iterations, bound 295.87276, 2 replays (14.4 s), 25.6 s
+A p050 BL every 100 s2: exit 0, 94 s; period 100 every seed 2: 201 iterations, bound 295.87757, 2 replays (15.1 s), 27.3 s
+A p050 BL every 100 s3: exit 0, 97 s; period 100 every seed 3: 201 iterations, bound 295.87447, 2 replays (15.4 s), 27.0 s
+A p050 BL every 20 s1: exit 0, 83 s; period 20 every seed 1: 105 iterations, bound 295.86667, 5 replays (14.1 s), 20.1 s
+A p050 BL every 20 s2: exit 0, 84 s; period 20 every seed 2: 101 iterations, bound 295.87425, 5 replays (15.6 s), 21.9 s
+A p050 BL every 20 s3: exit 0, 86 s; period 20 every seed 3: 101 iterations, bound 295.82947, 5 replays (16.1 s), 22.3 s
+A p050 BL doubling 10 s1: exit 0, 95 s; period 10 doubling seed 1: 161 iterations, bound 295.86918, 5 replays (14.7 s), 24.5 s
+A p050 BL doubling 10 s2: exit 0, 96 s; period 10 doubling seed 2: 161 iterations, bound 295.87509, 5 replays (15.8 s), 26.0 s
+A p050 BL doubling 10 s3: exit 0, 93 s; period 10 doubling seed 3: 161 iterations, bound 295.86513, 5 replays (14.8 s), 25.1 s
+A p070 SDDP s1: exit 0, 89 s; period 0 every seed 1: 300 iterations, bound 314.35582, 0 replays (0.0 s), 17.2 s
+A p070 SDDP s2: exit 0, 86 s; period 0 every seed 2: 300 iterations, bound 314.36377, 0 replays (0.0 s), 17.0 s
+A p070 SDDP s3: exit 0, 85 s; period 0 every seed 3: 300 iterations, bound 314.35841, 0 replays (0.0 s), 16.7 s
+A p070 BL every 100 s1: exit 0, 93 s; period 100 every seed 1: 201 iterations, bound 314.37205, 2 replays (14.3 s), 25.6 s
+A p070 BL every 100 s2: exit 0, 91 s; period 100 every seed 2: 201 iterations, bound 314.37253, 2 replays (14.7 s), 25.8 s
+A p070 BL every 100 s3: exit 0, 92 s; period 100 every seed 3: 201 iterations, bound 314.37483, 2 replays (14.2 s), 25.7 s
+A p070 BL every 20 s1: exit 0, 80 s; period 20 every seed 1: 103 iterations, bound 314.37043, 5 replays (14.2 s), 20.0 s
+A p070 BL every 20 s2: exit 0, 80 s; period 20 every seed 2: 101 iterations, bound 314.37077, 5 replays (14.9 s), 20.8 s
+A p070 BL every 20 s3: exit 0, 81 s; period 20 every seed 3: 101 iterations, bound 314.37219, 5 replays (14.7 s), 20.6 s
+A p070 BL doubling 10 s1: exit 0, 91 s; period 10 doubling seed 1: 161 iterations, bound 314.37234, 5 replays (14.9 s), 24.6 s
+A p070 BL doubling 10 s2: exit 0, 91 s; period 10 doubling seed 2: 161 iterations, bound 314.37192, 5 replays (14.8 s), 24.3 s
+A p070 BL doubling 10 s3: exit 0, 91 s; period 10 doubling seed 3: 161 iterations, bound 314.37437, 5 replays (15.6 s), 25.2 s
+A p085 SDDP s1: exit 0, 85 s; period 0 every seed 1: 300 iterations, bound 345.35609, 0 replays (0.0 s), 17.6 s
+A p085 SDDP s2: exit 0, 85 s; period 0 every seed 2: 300 iterations, bound 345.34826, 0 replays (0.0 s), 17.9 s
+A p085 SDDP s3: exit 0, 84 s; period 0 every seed 3: 300 iterations, bound 345.34135, 0 replays (0.0 s), 16.2 s
+A p085 BL every 100 s1: exit 0, 92 s; period 100 every seed 1: 201 iterations, bound 345.37115, 2 replays (14.1 s), 24.5 s
+A p085 BL every 100 s2: exit 0, 91 s; period 100 every seed 2: 201 iterations, bound 345.37122, 2 replays (14.3 s), 24.7 s
+A p085 BL every 100 s3: exit 0, 91 s; period 100 every seed 3: 201 iterations, bound 345.37064, 2 replays (14.8 s), 25.6 s
+A p085 BL every 20 s1: exit 0, 79 s; period 20 every seed 1: 112 iterations, bound 345.36019, 5 replays (13.7 s), 20.1 s
+A p085 BL every 20 s2: exit 0, 78 s; period 20 every seed 2: 115 iterations, bound 345.3646, 5 replays (13.6 s), 20.0 s
+A p085 BL every 20 s3: exit 0, 85 s; period 20 every seed 3: 121 iterations, bound 345.36244, 6 replays (18.7 s), 25.4 s
+A p085 BL doubling 10 s1: exit 0, 86 s; period 10 doubling seed 1: 161 iterations, bound 345.37048, 5 replays (13.6 s), 22.6 s
+A p085 BL doubling 10 s2: exit 0, 86 s; period 10 doubling seed 2: 161 iterations, bound 345.37104, 5 replays (13.9 s), 22.8 s
+A p085 BL doubling 10 s3: exit 0, 86 s; period 10 doubling seed 3: 161 iterations, bound 345.36914, 5 replays (13.8 s), 22.7 s
+A p095 SDDP s1: exit 0, 76 s; period 0 every seed 1: 300 iterations, bound 394.214, 0 replays (0.0 s), 15.6 s
+A p095 SDDP s2: exit 0, 75 s; period 0 every seed 2: 300 iterations, bound 394.21967, 0 replays (0.0 s), 15.7 s
+A p095 SDDP s3: exit 0, 79 s; period 0 every seed 3: 300 iterations, bound 394.22358, 0 replays (0.0 s), 16.7 s
+A p095 BL every 100 s1: exit 0, 86 s; period 100 every seed 1: 201 iterations, bound 394.29147, 2 replays (13.3 s), 23.9 s
+A p095 BL every 100 s2: exit 0, 87 s; period 100 every seed 2: 201 iterations, bound 394.29147, 2 replays (13.9 s), 24.5 s
+A p095 BL every 100 s3: exit 0, 87 s; period 100 every seed 3: 201 iterations, bound 394.29147, 2 replays (13.4 s), 24.2 s
+A p095 BL every 20 s1: exit 0, 82 s; period 20 every seed 1: 121 iterations, bound 394.27969, 6 replays (18.5 s), 25.2 s
+A p095 BL every 20 s2: exit 0, 81 s; period 20 every seed 2: 121 iterations, bound 394.29121, 6 replays (19.1 s), 25.7 s
+A p095 BL every 20 s3: exit 0, 73 s; period 20 every seed 3: 121 iterations, bound 394.28896, 6 replays (15.2 s), 20.8 s
+A p095 BL doubling 10 s1: exit 0, 72 s; period 10 doubling seed 1: 218 iterations, bound 394.28602, 5 replays (11.1 s), 20.1 s
+A p095 BL doubling 10 s2: exit 0, 71 s; period 10 doubling seed 2: 233 iterations, bound 394.2914, 5 replays (10.2 s), 20.0 s
+A p095 BL doubling 10 s3: exit 0, 71 s; period 10 doubling seed 3: 242 iterations, bound 394.29147, 5 replays (10.0 s), 20.0 s
