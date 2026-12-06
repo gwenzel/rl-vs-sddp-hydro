@@ -1,0 +1,32 @@
+{
+ "name": "DP-belief",
+ "n": 2000,
+ "mean_total": 296.4305,
+ "se_total": 1.145488392216766,
+ "median_total": 277.0,
+ "cvar95_total": 452.1980198019802,
+ "mean_op": 298.0015,
+ "mean_terminal": -1.571,
+ "mean_unserved": 1.163,
+ "total_unserved": 2326.0,
+ "frac_any_unserved": 0.3295,
+ "mean_min_storage": 0.8685,
+ "mean_end_storage": 1.571,
+ "mean_track": 0.0,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 0.0,
+  "max_energy_res": 0.0,
+  "max_bound_viol": 0.0,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "model_value": 295.8793900951758,
+ "grid": 0.25,
+ "decision_seconds": 0.029730249982094392,
+ "decisions": 48000,
+ "information": {
+  "z": false,
+  "past_inflows": true
+ }
+}

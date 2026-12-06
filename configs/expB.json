@@ -1,0 +1,15 @@
+{
+  "exp": "B",
+  "description": "Four-subsystem Brazilian benchmark physical data (MSPPy hydro_thermal, data/brazil) with our two-regime inflow model fitted to its 1931-2013 history. Not the official planning model.",
+  "system": {"T": 36},
+  "process": {"K": 5, "window": 12},
+  "persistence": ["fit", 0.5],
+  "primary_persistence": "fit",
+  "scenarios": {"train": 3000, "val": 300, "test": 1000, "seed_base": {"train": 44, "val": 55, "test": 66}},
+  "sddp": {"iterations": 1500, "time_limit": 1800, "seed": 1, "sim_paths": 1000, "energy_scale": 0.001,
+           "objective_scale": 1e-6},
+  "rl": {"steps": 120000, "eval_every": 10000, "reward_scale": "greedy_stage_mean", "lam_mult": [0.25, 1.5],
+         "lr": [0.0003], "tune_seed": 100, "seeds": [1, 2, 3, 4, 5],
+         "note": "lr fixed at 3e-4 (tuning only lambda) to bound wall time; same budget for both variants"},
+  "rule": {"phi": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0], "lam_mult": [0.25, 1.5]}
+}

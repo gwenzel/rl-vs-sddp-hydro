@@ -1,0 +1,33 @@
+{
+ "name": "Rule-curve",
+ "n": 1000,
+ "mean_total": 245208427.1086599,
+ "se_total": 1360662.2994202434,
+ "median_total": 242320978.12074947,
+ "cvar95_total": 331015754.4930884,
+ "mean_op": 296811051.5340383,
+ "mean_terminal": -51602624.42537839,
+ "mean_unserved": 112837.08185970238,
+ "total_unserved": 112837081.85970238,
+ "frac_any_unserved": 1.0,
+ "mean_min_storage": 80605.2854335119,
+ "mean_end_storage": 217889.19551069444,
+ "mean_track": 67944.8187493221,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 8.731149137020111e-11,
+  "max_energy_res": 7.275957614183426e-11,
+  "max_bound_viol": 7.275957614183426e-11,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "phi": 1.0,
+ "lam": 1461.385,
+ "decision_seconds": 5.004690790956374,
+ "decisions": 36000,
+ "tuned_on": "validation",
+ "n_configs": 22,
+ "information": {
+  "z": false
+ }
+}

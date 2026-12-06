@@ -1,0 +1,11 @@
+{"cmd": "scenarios", "seconds": 5.677965791983297, "finished": "Wed Nov 25 22:46:03 2026"}
+{"cmd": "sddp", "seconds": 1721.9855536249815, "finished": "Wed Nov 25 23:22:28 2026"}
+{"cmd": "sddp", "seconds": 825.1497766249813, "finished": "Wed Nov 25 23:38:15 2026"}
+{"cmd": "sddp", "seconds": 845.236148624972, "finished": "Wed Nov 25 23:56:57 2026"}
+{"cmd": "rules", "seconds": 99.84036379097961, "finished": "Wed Nov 25 23:59:44 2026"}
+{"cmd": "sddp", "seconds": 818.4420734579908, "finished": "Thu Nov 26 00:16:36 2026"}
+{"cmd": "rl-tune", "seconds": 4921.451653374999, "finished": "Thu Nov 26 01:43:08 2026"}
+{"cmd": "rl-final", "seconds": 2350.7664502080297, "finished": "Thu Nov 26 01:53:29 2026"}
+{"cmd": "rl-final", "seconds": 1574.3668563749525, "finished": "Thu Nov 26 02:09:27 2026"}
+{"cmd": "rl-eval", "seconds": 37.78032704198267, "finished": "Thu Nov 26 02:10:20 2026"}
+{"cmd": "collect", "seconds": 0.31253100000321865, "finished": "Thu Nov 26 02:10:21 2026"}

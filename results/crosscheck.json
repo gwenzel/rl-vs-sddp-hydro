@@ -1,0 +1,24 @@
+{
+  "msppy3": {
+    "iterations": 500,
+    "msppy": 782309.1877977113,
+    "sddp_bound": 782309.0570109503,
+    "seconds": 133.8277678489685,
+    "rel_err": 1.6718039759651202e-07,
+    "data_dir": "data/brazil"
+  },
+  "stage_A": {
+    "system": "A_single",
+    "n": 200,
+    "all_optimal": true,
+    "max_rel_obj_diff": 2.1765578977137784e-16,
+    "max_rel_phys_diff_alt_optima_possible": 3.3780099758561597e-16
+  },
+  "stage_B": {
+    "system": "B_brazil4",
+    "n": 200,
+    "all_optimal": true,
+    "max_rel_obj_diff": 3.297654350920158e-15,
+    "max_rel_phys_diff_alt_optima_possible": 3.1477609713328774e-15
+  }
+}

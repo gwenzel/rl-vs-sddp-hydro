@@ -1,0 +1,110 @@
+{
+ "name": "QL-restricted-80k",
+ "n": 2000,
+ "mean_total": 470.9507,
+ "se_total": 3.67472432356253,
+ "median_total": 456.70000000000005,
+ "cvar95_total": 775.3719999999998,
+ "mean_op": 473.32480000000004,
+ "mean_terminal": -2.3741000000000003,
+ "mean_unserved": 10.339400000000001,
+ "total_unserved": 20678.800000000003,
+ "frac_any_unserved": 0.906,
+ "mean_min_storage": 0.7182999999999999,
+ "mean_end_storage": 2.3741000000000003,
+ "mean_track": 0.0,
+ "failures": 0,
+ "seeds": [
+  {
+   "seed": 1,
+   "power": 0.8,
+   "eps0": 0.3,
+   "episodes": 3334,
+   "months": 80016,
+   "best_val": 466.246,
+   "best_step": 80016,
+   "exact_value": 475.0181933377068,
+   "train_seconds": 0.005091833008918911,
+   "visited_sa": 8533,
+   "decision_seconds": 0.0028980420320294797,
+   "decisions": 48000,
+   "information": {
+    "z": false,
+    "past_inflows": false
+   }
+  },
+  {
+   "seed": 2,
+   "power": 0.8,
+   "eps0": 0.3,
+   "episodes": 3334,
+   "months": 80016,
+   "best_val": 475.412,
+   "best_step": 80016,
+   "exact_value": 484.18038441826263,
+   "train_seconds": 0.00431845907587558,
+   "visited_sa": 8546,
+   "decision_seconds": 0.0027577500441111624,
+   "decisions": 48000,
+   "information": {
+    "z": false,
+    "past_inflows": false
+   }
+  },
+  {
+   "seed": 3,
+   "power": 0.8,
+   "eps0": 0.3,
+   "episodes": 3334,
+   "months": 80016,
+   "best_val": 472.358,
+   "best_step": 80016,
+   "exact_value": 475.7362573956002,
+   "train_seconds": 0.004815959022380412,
+   "visited_sa": 8503,
+   "decision_seconds": 0.0027332500321790576,
+   "decisions": 48000,
+   "information": {
+    "z": false,
+    "past_inflows": false
+   }
+  },
+  {
+   "seed": 4,
+   "power": 0.8,
+   "eps0": 0.3,
+   "episodes": 3334,
+   "months": 80016,
+   "best_val": 464.518,
+   "best_step": 80016,
+   "exact_value": 471.38714636810136,
+   "train_seconds": 0.00445825100177899,
+   "visited_sa": 8517,
+   "decision_seconds": 0.002639540995005518,
+   "decisions": 48000,
+   "information": {
+    "z": false,
+    "past_inflows": false
+   }
+  },
+  {
+   "seed": 5,
+   "power": 0.8,
+   "eps0": 0.3,
+   "episodes": 3334,
+   "months": 80016,
+   "best_val": 460.678,
+   "best_step": 80016,
+   "exact_value": 466.5358322541771,
+   "train_seconds": 0.005156958068255335,
+   "visited_sa": 8539,
+   "decision_seconds": 0.0026354590081609786,
+   "decisions": 48000,
+   "information": {
+    "z": false,
+    "past_inflows": false
+   }
+  }
+ ],
+ "note": "per-path metrics averaged over seeds"
+}

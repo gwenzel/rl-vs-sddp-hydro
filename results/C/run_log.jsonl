@@ -1,0 +1,10 @@
+{"cmd": "sddp", "seconds": 255.81993633299135, "finished": "Sun Nov 29 20:04:30 2026"}
+{"cmd": "rl-tune", "seconds": 3902.385320583009, "finished": "Sun Nov 29 21:13:39 2026"}
+{"cmd": "rl-final", "seconds": 4633.900003583985, "finished": "Sun Nov 29 22:55:43 2026"}
+{"cmd": "collect", "seconds": 21.894029874994885, "finished": "Sun Nov 29 22:56:05 2026"}
+{"cmd": "sddp", "seconds": 340.65789174998645, "finished": "Sun Nov 29 23:03:02 2026"}
+{"cmd": "collect", "seconds": 19.801467665995006, "finished": "Sun Nov 29 23:03:26 2026"}
+{"cmd": "collect", "seconds": 18.534807250020094, "finished": "Sun Nov 29 23:04:20 2026"}
+{"cmd": "decompose", "seconds": 6.122975416015834, "finished": "Sun Nov 29 23:05:26 2026"}
+{"cmd": "collect", "seconds": 19.090626916033216, "finished": "Mon Nov 30 00:15:11 2026"}
+{"cmd": "convexity", "seconds": 0.8879604999674484, "finished": "Sat Dec  5 19:03:02 2026"}

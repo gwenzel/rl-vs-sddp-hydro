@@ -1,0 +1,60 @@
+% Slide figure: the decision-stage Bellman equation of the informed problem (report eq. bellman, methods.tex).
+% Build: tectonic slide_bellman.tex   (PNG: qlmanage -t -s 2400 -o <dir> slide_bellman.pdf, then rename <dir>/slide_bellman.pdf.png)
+\documentclass[border=0pt]{standalone}
+\usepackage{amsmath,amssymb}
+\usepackage{fontspec}
+\setsansfont{Helvetica Neue}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{0B0B0B}
+\definecolor{ink2}{HTML}{52514E}
+\definecolor{muted}{HTML}{898781}
+\definecolor{sig}{HTML}{1296C9}   % regime signal (same as slide_loop)
+\definecolor{now}{HTML}{EB6834}   % this month's cost
+\definecolor{fut}{HTML}{2A78D6}   % future cost
+\definecolor{head}{HTML}{8A4FC7}  % Experiment C head effect
+\newcommand{\lab}[1]{\text{\sffamily\footnotesize #1}}
+\newcommand{\z}{{\color{sig}z}}
+\newcommand{\zp}{{\color{sig}z'}}
+\newcommand{\eh}{{\color{head}\eta_a(v)}}
+\begin{document}
+\color{ink}
+% fixed page 5.677 x 3.44 in (PNG 2000 x 1212 px), the size of the earlier version without the head effect
+\begin{minipage}[c][3.44in][c]{5.677in}
+\centering
+\begin{minipage}{5.4in}
+\centering
+\Large
+\[
+\underbrace{V_t(v,\, i,\, \z)}_{\substack{\lab{lowest expected}\\[-1pt]\lab{cost from month $t$}\\[-1pt]\lab{to the end}}}
+\;=\;
+\min_{a\,\in\,\mathcal A_t(v,\,i)}
+\Big\{\,
+{\color{now}\underbrace{\color{ink}c(a)}_{\substack{\lab{this month's}\\[-1pt]\lab{cost: thermal}\\[-1pt]\lab{fuel + shortage}}}}
+\;+\;
+{\color{fut}\underbrace{\color{ink}\mathbb E\big[\,V_{t+1}(v',\, i',\, \zp)\;\big|\;\z\,\big]}_{\substack{\lab{expected future cost of the}\\[-1pt]\lab{water left, $v'$; regime $\z$ sets}\\[-1pt]\lab{the odds of next month's inflow}}}}
+\,\Big\}
+\]
+
+\vspace{2pt}
+\normalsize
+\begin{tabular}{@{}r@{\hspace{10pt}}l@{}}
+$v' = v + i - h - q,\;\; 0 \le v' \le \bar V$ & {\sffamily\small\color{ink2} water balance} \\[1pt]
+$\eh\, h + g + l = d$ & {\sffamily\small\color{ink2} meet demand} \\[1pt]
+$h \le \bar H,\;\; g \le \bar G,\;\; q,\, l \ge 0$ & {\sffamily\small\color{ink2} limits} \\[1pt]
+$V_{T+1}(v) = -\,c^{\mathrm{term}}\, v$ & {\sffamily\small\color{ink2} value of water left at the end} \\[5pt]
+${\color{head}\eta_a(v) = 1 - a + 2a\,v/\bar V}$ & {\sffamily\small\color{head} head effect: fuller reservoir, more energy} \\[-1pt]
+ & {\sffamily\footnotesize\color{head}\textbf{A, B:} $a=0$ ($\eta\equiv 1$)\quad \textbf{C:} $a$ up to $0.4$} \\
+\end{tabular}
+
+\vspace{4pt}
+{\sffamily\footnotesize\color{head}
+$a>0$: $\eta_a(v)\,h$ is bilinear, so $V_t$ is not convex in $v$ and SDDP's cuts can overshoot it\par}
+
+\vspace{6pt}
+{\sffamily\footnotesize\color{muted}
+state: storage $v$, inflow $i$, regime $\z\in\{$dry, normal$\}$, $P(\zp=\z)=p$\quad$\cdot$\quad action $a=(h,q,g,l)$\par
+\vspace{1pt}
+without the signal a policy sees only $(v, i, t)$: drop $\z$ and the problem is no longer Markov\par}
+\end{minipage}
+\end{minipage}
+\end{document}

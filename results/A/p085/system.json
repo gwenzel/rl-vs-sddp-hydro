@@ -1,0 +1,85 @@
+{
+ "name": "A_single",
+ "regions": [
+  "R"
+ ],
+ "n_nodes": 1,
+ "v_max": [
+  10.0
+ ],
+ "h_max": [
+  3.0
+ ],
+ "v0": [
+  5.0
+ ],
+ "spill_cost": 0.0,
+ "plant_region": [
+  0
+ ],
+ "plant_lb": [
+  0.0
+ ],
+ "plant_ub": [
+  4.0
+ ],
+ "plant_cost": [
+  3.0
+ ],
+ "deficit_depth": [
+  null
+ ],
+ "deficit_cost": [
+  20.0
+ ],
+ "edges": [],
+ "edge_cap": [],
+ "edge_cost": [],
+ "demand": [
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ],
+  [
+   6.0
+  ]
+ ],
+ "c_terminal": [
+  1.0
+ ],
+ "T": 24,
+ "month0": 0,
+ "meta": {
+  "units": "arbitrary energy-equivalent units; cost in model cost units",
+  "synthetic": true
+ }
+}

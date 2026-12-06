@@ -1,0 +1,40 @@
+{
+ "name": "QL-restricted-80k_seed5",
+ "n": 2000,
+ "mean_total": 436.9315,
+ "se_total": 2.435892893985794,
+ "median_total": 428.0,
+ "cvar95_total": 679.0,
+ "mean_op": 438.8795,
+ "mean_terminal": -1.948,
+ "mean_unserved": 8.5345,
+ "total_unserved": 17069.0,
+ "frac_any_unserved": 0.9785,
+ "mean_min_storage": 0.389,
+ "mean_end_storage": 1.948,
+ "mean_track": 0.0,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 0.0,
+  "max_energy_res": 0.0,
+  "max_bound_viol": 0.0,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "seed": 5,
+ "power": 0.8,
+ "eps0": 0.3,
+ "episodes": 3334,
+ "months": 80016,
+ "best_val": 443.022,
+ "best_step": 80016,
+ "exact_value": 440.0595093124974,
+ "train_seconds": 0.0036536669940687716,
+ "visited_sa": 8525,
+ "decision_seconds": 0.0026566670276224613,
+ "decisions": 48000,
+ "information": {
+  "z": false,
+  "past_inflows": false
+ }
+}

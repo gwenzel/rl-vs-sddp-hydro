@@ -1,0 +1,19 @@
+{
+  "exp": "A",
+  "description": "Controlled single-reservoir synthetic system (default parameters). Arbitrary units.",
+  "system": {"T": 24, "V_max": 10, "v1": 5, "H_max": 3, "G_max": 4, "demand": 6, "c_g": 3, "c_l": 20,
+             "c_terminal": 1, "spill_cost": 0},
+  "process": {"p_dry_init": 0.5, "dry_support": [0, 1, 2], "normal_support": [2, 3, 4],
+              "support_probs": [0.25, 0.5, 0.25]},
+  "persistence": [0.5, 0.7, 0.85, 0.95],
+  "primary_persistence": 0.85,
+  "scenarios": {"train": 5000, "val": 500, "test": 2000, "seed_base": {"train": 11, "val": 22, "test": 33}},
+  "dp": {"grids": [1.0, 0.5, 0.25, 0.1], "main_grid": 0.25, "belief_grid": 401},
+  "sddp": {"iterations": 300, "time_limit": 900, "seed": 1, "sim_paths": 2000},
+  "rl": {"steps": 80000, "eval_every": 5000, "reward_scale": 10.0, "lam_mult": [0.25, 1.5], "lr": [0.0003, 0.001],
+         "tune_seed": 100, "seeds": [1, 2, 3, 4, 5]},
+  "tabq": {"grid": 1.0, "chunk": 100000, "checkpoints": [1000, 3334, 10000, 30000, 100000, 300000, 1000000, 3000000,
+            10000000], "sac_budget_episodes": 3334, "power": [0.6, 0.8], "eps0": [0.3, 1.0], "tune_seed": 100,
+            "seeds": [1, 2, 3, 4, 5]},
+  "rule": {"phi": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0], "lam_mult": [0.25, 1.5]}
+}

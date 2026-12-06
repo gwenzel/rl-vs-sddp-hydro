@@ -1,0 +1,40 @@
+{
+ "name": "QL-informed_seed4",
+ "n": 2000,
+ "mean_total": 315.278,
+ "se_total": 1.7234922601466456,
+ "median_total": 279.5,
+ "cvar95_total": 532.17,
+ "mean_op": 317.4875,
+ "mean_terminal": -2.2095,
+ "mean_unserved": 2.203,
+ "total_unserved": 4406.0,
+ "frac_any_unserved": 0.4425,
+ "mean_min_storage": 0.9855,
+ "mean_end_storage": 2.2095,
+ "mean_track": 0.0,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 0.0,
+  "max_energy_res": 0.0,
+  "max_bound_viol": 0.0,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "seed": 4,
+ "power": 0.8,
+ "eps0": 1.0,
+ "episodes": 10000000,
+ "months": 240000000,
+ "best_val": 316.796,
+ "best_step": 240000000,
+ "exact_value": 314.4674675411589,
+ "train_seconds": 12.735903003020212,
+ "visited_sa": 11597,
+ "decision_seconds": 0.0024144580238498747,
+ "decisions": 48000,
+ "information": {
+  "z": true,
+  "past_inflows": false
+ }
+}

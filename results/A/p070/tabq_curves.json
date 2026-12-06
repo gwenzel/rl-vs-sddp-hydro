@@ -1,0 +1,1870 @@
+{
+ "J_dp": 314.3763603196119,
+ "J_dp_independent_exact": 314.6316590053265,
+ "tune": [
+  {
+   "variant": "informed",
+   "power": 0.6,
+   "eps0": 0.3,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 483.34104599467815,
+     "val_mean": 484.672,
+     "visited_sa": 7188,
+     "train_seconds": 0.0009962909971363842
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 469.6939669706229,
+     "val_mean": 472.634,
+     "visited_sa": 10089,
+     "train_seconds": 0.0031894160201773047
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 399.5621527266759,
+     "val_mean": 398.902,
+     "visited_sa": 11531,
+     "train_seconds": 0.012518958072178066
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 359.3847399454772,
+     "val_mean": 363.284,
+     "visited_sa": 11552,
+     "train_seconds": 0.031457583128940314
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 316.32768215461255,
+     "val_mean": 318.478,
+     "visited_sa": 11568,
+     "train_seconds": 0.12408395810052752
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 315.8071744764735,
+     "val_mean": 317.87,
+     "visited_sa": 11580,
+     "train_seconds": 0.3423737500561401
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 315.419496961542,
+     "val_mean": 317.498,
+     "visited_sa": 11591,
+     "train_seconds": 1.116266541997902
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 315.22308924952506,
+     "val_mean": 317.388,
+     "visited_sa": 11597,
+     "train_seconds": 3.2661240830202587
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 315.1748531311184,
+     "val_mean": 317.4,
+     "visited_sa": 11597,
+     "train_seconds": 11.095019166066777
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.6,
+   "eps0": 1.0,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 508.49291864981274,
+     "val_mean": 507.954,
+     "visited_sa": 6053,
+     "train_seconds": 0.0011122499709017575
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 464.83690830763106,
+     "val_mean": 467.606,
+     "visited_sa": 9486,
+     "train_seconds": 0.0032570419716648757
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 417.970811021424,
+     "val_mean": 419.026,
+     "visited_sa": 11513,
+     "train_seconds": 0.012128708942327648
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 350.9375903452349,
+     "val_mean": 355.174,
+     "visited_sa": 11576,
+     "train_seconds": 0.03425912495004013
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 316.00075530228105,
+     "val_mean": 318.264,
+     "visited_sa": 11589,
+     "train_seconds": 0.12687316699884832
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 315.04883534402524,
+     "val_mean": 317.428,
+     "visited_sa": 11596,
+     "train_seconds": 0.3470153759699315
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.9129386237872,
+     "val_mean": 317.26,
+     "visited_sa": 11597,
+     "train_seconds": 1.0963465438690037
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.71336171205786,
+     "val_mean": 316.996,
+     "visited_sa": 11597,
+     "train_seconds": 3.2439812518423423
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.62324870439,
+     "val_mean": 316.91,
+     "visited_sa": 11597,
+     "train_seconds": 11.037146669987123
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 449.2266125285488,
+     "val_mean": 454.132,
+     "visited_sa": 6968,
+     "train_seconds": 0.0009602089994587004
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 418.1003526173455,
+     "val_mean": 419.416,
+     "visited_sa": 9466,
+     "train_seconds": 0.004925458983052522
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 381.58155082776597,
+     "val_mean": 388.032,
+     "visited_sa": 11513,
+     "train_seconds": 0.010336041974369437
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 350.97634225229115,
+     "val_mean": 355.152,
+     "visited_sa": 11555,
+     "train_seconds": 0.030451291939243674
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 338.4167047523786,
+     "val_mean": 341.7,
+     "visited_sa": 11567,
+     "train_seconds": 0.12220587494084612
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 325.1605207974743,
+     "val_mean": 327.652,
+     "visited_sa": 11585,
+     "train_seconds": 0.3483139989548363
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 316.44786641097517,
+     "val_mean": 319.078,
+     "visited_sa": 11593,
+     "train_seconds": 1.0844626658945344
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.6308820445221,
+     "val_mean": 317.028,
+     "visited_sa": 11597,
+     "train_seconds": 3.246917120879516
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.5262987685312,
+     "val_mean": 316.92,
+     "visited_sa": 11597,
+     "train_seconds": 10.944750035007019
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 470.6121432116506,
+     "val_mean": 467.93,
+     "visited_sa": 6018,
+     "train_seconds": 0.0010453749564476311
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 425.48776629898293,
+     "val_mean": 428.642,
+     "visited_sa": 8972,
+     "train_seconds": 0.0033367499709129333
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 382.2292176393428,
+     "val_mean": 384.268,
+     "visited_sa": 11456,
+     "train_seconds": 0.012025374977383763
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 350.96120045095665,
+     "val_mean": 354.602,
+     "visited_sa": 11577,
+     "train_seconds": 0.028021791018545628
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 337.12039692158953,
+     "val_mean": 341.852,
+     "visited_sa": 11588,
+     "train_seconds": 0.10999387397896498
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 324.4372258819533,
+     "val_mean": 326.818,
+     "visited_sa": 11593,
+     "train_seconds": 0.35991745692444965
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 316.9001163417463,
+     "val_mean": 319.68,
+     "visited_sa": 11597,
+     "train_seconds": 1.1392576658981852
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.4705717940703,
+     "val_mean": 316.854,
+     "visited_sa": 11597,
+     "train_seconds": 3.2240097898757085
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4658751832181,
+     "val_mean": 316.88,
+     "visited_sa": 11597,
+     "train_seconds": 10.977679662639275
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.6,
+   "eps0": 0.3,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 470.626438003111,
+     "val_mean": 475.212,
+     "visited_sa": 6272,
+     "train_seconds": 0.0009337500086985528
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 449.33278239424635,
+     "val_mean": 454.6,
+     "visited_sa": 8775,
+     "train_seconds": 0.004726583021692932
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 401.41650124361,
+     "val_mean": 404.89,
+     "visited_sa": 9598,
+     "train_seconds": 0.010359625041019171
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 336.2994673023874,
+     "val_mean": 338.476,
+     "visited_sa": 9607,
+     "train_seconds": 0.035357041051611304
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 317.38926714585546,
+     "val_mean": 319.902,
+     "visited_sa": 9624,
+     "train_seconds": 0.11655599903315306
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 316.5733173406577,
+     "val_mean": 318.81,
+     "visited_sa": 9634,
+     "train_seconds": 0.34805166599107906
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 316.3767662983623,
+     "val_mean": 318.612,
+     "visited_sa": 9641,
+     "train_seconds": 1.1075857499963604
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 316.0532095036107,
+     "val_mean": 318.294,
+     "visited_sa": 9645,
+     "train_seconds": 3.2607709977892227
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 315.63105780983403,
+     "val_mean": 317.944,
+     "visited_sa": 9645,
+     "train_seconds": 10.966095333802514
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.6,
+   "eps0": 1.0,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 478.15034908753057,
+     "val_mean": 480.724,
+     "visited_sa": 5523,
+     "train_seconds": 0.001026917016133666
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 456.37634538772517,
+     "val_mean": 462.902,
+     "visited_sa": 8367,
+     "train_seconds": 0.005537000019103289
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 399.73746280818983,
+     "val_mean": 405.544,
+     "visited_sa": 9596,
+     "train_seconds": 0.016022166004404426
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 343.1769833724662,
+     "val_mean": 346.348,
+     "visited_sa": 9631,
+     "train_seconds": 0.03670754103222862
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 316.3940321952009,
+     "val_mean": 318.446,
+     "visited_sa": 9637,
+     "train_seconds": 0.11098145804135129
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 316.01153006858726,
+     "val_mean": 318.112,
+     "visited_sa": 9645,
+     "train_seconds": 0.32594891503686085
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 315.4087695158407,
+     "val_mean": 317.794,
+     "visited_sa": 9645,
+     "train_seconds": 1.0974277470377274
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 315.1228839382824,
+     "val_mean": 317.518,
+     "visited_sa": 9645,
+     "train_seconds": 3.185180206259247
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.8380641418494,
+     "val_mean": 317.244,
+     "visited_sa": 9645,
+     "train_seconds": 10.875678545213304
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 436.3726346098979,
+     "val_mean": 438.664,
+     "visited_sa": 6106,
+     "train_seconds": 0.0015677919727750123
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 417.86909366163627,
+     "val_mean": 421.278,
+     "visited_sa": 8236,
+     "train_seconds": 0.0035872089792974293
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 366.38410171100935,
+     "val_mean": 370.146,
+     "visited_sa": 9588,
+     "train_seconds": 0.012480624951422215
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 349.836899371422,
+     "val_mean": 351.438,
+     "visited_sa": 9610,
+     "train_seconds": 0.03453979193000123
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 334.92833433315195,
+     "val_mean": 337.17,
+     "visited_sa": 9621,
+     "train_seconds": 0.11184066697023809
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 319.2753248535396,
+     "val_mean": 321.75,
+     "visited_sa": 9630,
+     "train_seconds": 0.32581658399431035
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.646735529586,
+     "val_mean": 316.874,
+     "visited_sa": 9639,
+     "train_seconds": 1.1017239589709789
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.5701905335759,
+     "val_mean": 316.848,
+     "visited_sa": 9644,
+     "train_seconds": 3.2516757088596933
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.55923018388006,
+     "val_mean": 316.842,
+     "visited_sa": 9645,
+     "train_seconds": 11.030260914936662
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 100,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 453.71697751602665,
+     "val_mean": 456.766,
+     "visited_sa": 5402,
+     "train_seconds": 0.0010013330029323697
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 404.82949072601576,
+     "val_mean": 409.858,
+     "visited_sa": 7842,
+     "train_seconds": 0.0030530410003848374
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 371.87709959531986,
+     "val_mean": 374.358,
+     "visited_sa": 9585,
+     "train_seconds": 0.009486957977060229
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 347.0923356888483,
+     "val_mean": 349.13,
+     "visited_sa": 9626,
+     "train_seconds": 0.03445662499871105
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 332.3179268635796,
+     "val_mean": 335.676,
+     "visited_sa": 9639,
+     "train_seconds": 0.1252092079957947
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 319.08139547643293,
+     "val_mean": 321.69,
+     "visited_sa": 9641,
+     "train_seconds": 0.3430682090111077
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.5093787576163,
+     "val_mean": 316.858,
+     "visited_sa": 9645,
+     "train_seconds": 1.1018835420254618
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.4902082231777,
+     "val_mean": 316.816,
+     "visited_sa": 9645,
+     "train_seconds": 3.3082909979857504
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.47787309580656,
+     "val_mean": 316.796,
+     "visited_sa": 9645,
+     "train_seconds": 11.036198664049152
+    }
+   ]
+  }
+ ],
+ "final": [
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 1,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 444.70258127222286,
+     "val_mean": 450.206,
+     "visited_sa": 6922,
+     "train_seconds": 0.0016952499863691628
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 424.25086220763546,
+     "val_mean": 427.108,
+     "visited_sa": 9505,
+     "train_seconds": 0.005605166952591389
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 375.7719172728307,
+     "val_mean": 376.54,
+     "visited_sa": 11497,
+     "train_seconds": 0.014993166958447546
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 357.87344962324437,
+     "val_mean": 360.936,
+     "visited_sa": 11556,
+     "train_seconds": 0.041062124946620315
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 343.7180792352313,
+     "val_mean": 346.94,
+     "visited_sa": 11566,
+     "train_seconds": 0.12244362494675443
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 323.2696738384397,
+     "val_mean": 326.344,
+     "visited_sa": 11579,
+     "train_seconds": 0.3836915419087745
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.70321144533625,
+     "val_mean": 316.836,
+     "visited_sa": 11588,
+     "train_seconds": 1.3318198338383809
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.5891630005963,
+     "val_mean": 316.818,
+     "visited_sa": 11595,
+     "train_seconds": 3.757460668042768
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.5801720804446,
+     "val_mean": 316.802,
+     "visited_sa": 11597,
+     "train_seconds": 12.369641720375512
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 2,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 457.57566857499666,
+     "val_mean": 458.54,
+     "visited_sa": 6923,
+     "train_seconds": 0.0010530829895287752
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 413.2562784203603,
+     "val_mean": 417.44,
+     "visited_sa": 9359,
+     "train_seconds": 0.004889958014246076
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 375.5814405541284,
+     "val_mean": 378.994,
+     "visited_sa": 11504,
+     "train_seconds": 0.013696125010028481
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 354.88428660204363,
+     "val_mean": 356.61,
+     "visited_sa": 11552,
+     "train_seconds": 0.038159500050824136
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 337.95546786499966,
+     "val_mean": 341.682,
+     "visited_sa": 11565,
+     "train_seconds": 0.14704925002297387
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 326.4488605897865,
+     "val_mean": 329.95,
+     "visited_sa": 11577,
+     "train_seconds": 0.41553608304820955
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 317.2277697614022,
+     "val_mean": 319.584,
+     "visited_sa": 11589,
+     "train_seconds": 1.3000887491507456
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.4426155708322,
+     "val_mean": 316.798,
+     "visited_sa": 11596,
+     "train_seconds": 3.7559662471176125
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4358379233747,
+     "val_mean": 316.786,
+     "visited_sa": 11597,
+     "train_seconds": 12.279575872933492
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 3,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 434.2149801937877,
+     "val_mean": 437.844,
+     "visited_sa": 6904,
+     "train_seconds": 0.0013535410398617387
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 425.46103041394827,
+     "val_mean": 428.486,
+     "visited_sa": 9417,
+     "train_seconds": 0.00524104101350531
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 375.4373962488102,
+     "val_mean": 379.134,
+     "visited_sa": 11499,
+     "train_seconds": 0.011828916030935943
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 351.58589930961875,
+     "val_mean": 353.08,
+     "visited_sa": 11561,
+     "train_seconds": 0.031091040989849716
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 334.3951340636909,
+     "val_mean": 337.962,
+     "visited_sa": 11570,
+     "train_seconds": 0.12502041598781943
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 329.01218531177176,
+     "val_mean": 334.826,
+     "visited_sa": 11578,
+     "train_seconds": 0.3990914160385728
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.55436193057363,
+     "val_mean": 317.004,
+     "visited_sa": 11590,
+     "train_seconds": 1.2590437900507823
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.47289466269365,
+     "val_mean": 316.788,
+     "visited_sa": 11597,
+     "train_seconds": 3.735030704177916
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.47289466269365,
+     "val_mean": 316.788,
+     "visited_sa": 11597,
+     "train_seconds": 12.469835290219635
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 4,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 453.939169687173,
+     "val_mean": 456.03,
+     "visited_sa": 6934,
+     "train_seconds": 0.001653416024055332
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 414.12240838269196,
+     "val_mean": 417.214,
+     "visited_sa": 9534,
+     "train_seconds": 0.004147416038904339
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 378.9090288521511,
+     "val_mean": 385.93,
+     "visited_sa": 11490,
+     "train_seconds": 0.012897499022074044
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 357.1677000748681,
+     "val_mean": 360.688,
+     "visited_sa": 11548,
+     "train_seconds": 0.036472456995397806
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 357.7041687418492,
+     "val_mean": 360.076,
+     "visited_sa": 11565,
+     "train_seconds": 0.1221616649418138
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 343.5821934641946,
+     "val_mean": 345.574,
+     "visited_sa": 11574,
+     "train_seconds": 0.39250145701225847
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 315.18837369670194,
+     "val_mean": 317.59,
+     "visited_sa": 11589,
+     "train_seconds": 1.2616670400602743
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.54153671030724,
+     "val_mean": 316.94,
+     "visited_sa": 11597,
+     "train_seconds": 3.7348778311279602
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.5205448947104,
+     "val_mean": 316.976,
+     "visited_sa": 11597,
+     "train_seconds": 12.538215457869228
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 0.3,
+   "seed": 5,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 442.4962475901094,
+     "val_mean": 444.688,
+     "visited_sa": 6856,
+     "train_seconds": 0.0017615419928915799
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 425.1362603842738,
+     "val_mean": 428.82,
+     "visited_sa": 9438,
+     "train_seconds": 0.005133792001288384
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 381.458840167541,
+     "val_mean": 381.794,
+     "visited_sa": 11497,
+     "train_seconds": 0.011265542008914053
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 351.8820690535013,
+     "val_mean": 354.15,
+     "visited_sa": 11548,
+     "train_seconds": 0.037218499986920506
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 339.22642339933344,
+     "val_mean": 342.346,
+     "visited_sa": 11564,
+     "train_seconds": 0.1148567499476485
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 321.8661233654575,
+     "val_mean": 324.638,
+     "visited_sa": 11578,
+     "train_seconds": 0.3797608749009669
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 316.9765613506716,
+     "val_mean": 319.35,
+     "visited_sa": 11590,
+     "train_seconds": 1.2316386239835992
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.5284539570124,
+     "val_mean": 316.788,
+     "visited_sa": 11597,
+     "train_seconds": 3.649457082967274
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4790466443515,
+     "val_mean": 316.742,
+     "visited_sa": 11597,
+     "train_seconds": 12.28814270393923
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 1,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 480.71392375359346,
+     "val_mean": 482.936,
+     "visited_sa": 5967,
+     "train_seconds": 0.0014997500111348927
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 429.184156474077,
+     "val_mean": 431.35,
+     "visited_sa": 8876,
+     "train_seconds": 0.004216959001496434
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 398.71024313627504,
+     "val_mean": 400.758,
+     "visited_sa": 11449,
+     "train_seconds": 0.014749958994798362
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 366.54002921372876,
+     "val_mean": 369.266,
+     "visited_sa": 11578,
+     "train_seconds": 0.04823929298436269
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 341.88450972845794,
+     "val_mean": 346.736,
+     "visited_sa": 11593,
+     "train_seconds": 0.1314385010045953
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 324.3851171636639,
+     "val_mean": 327.458,
+     "visited_sa": 11596,
+     "train_seconds": 0.41456216701772064
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.60154679129323,
+     "val_mean": 316.738,
+     "visited_sa": 11597,
+     "train_seconds": 1.2928661259938963
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.5116395265553,
+     "val_mean": 316.772,
+     "visited_sa": 11597,
+     "train_seconds": 3.77829175273655
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4951373577319,
+     "val_mean": 316.736,
+     "visited_sa": 11597,
+     "train_seconds": 12.295880007673986
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 2,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 472.1508082056571,
+     "val_mean": 473.23,
+     "visited_sa": 5869,
+     "train_seconds": 0.0017393329762853682
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 411.4240350393386,
+     "val_mean": 415.232,
+     "visited_sa": 8933,
+     "train_seconds": 0.0054920410038903356
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 390.6503614824669,
+     "val_mean": 391.566,
+     "visited_sa": 11409,
+     "train_seconds": 0.015964000020176172
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 356.80347641998355,
+     "val_mean": 357.54,
+     "visited_sa": 11576,
+     "train_seconds": 0.03956604201812297
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 336.12980101550824,
+     "val_mean": 338.254,
+     "visited_sa": 11587,
+     "train_seconds": 0.11689254199154675
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 322.59892438623274,
+     "val_mean": 325.16,
+     "visited_sa": 11593,
+     "train_seconds": 0.40112504200078547
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 315.2556062023601,
+     "val_mean": 317.492,
+     "visited_sa": 11597,
+     "train_seconds": 1.2614493759465404
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.46997948867875,
+     "val_mean": 316.612,
+     "visited_sa": 11597,
+     "train_seconds": 3.7118225829326548
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4468754888227,
+     "val_mean": 316.628,
+     "visited_sa": 11597,
+     "train_seconds": 12.734840959892608
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 3,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 472.9820841753021,
+     "val_mean": 473.08,
+     "visited_sa": 6016,
+     "train_seconds": 0.0018630410195328295
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 413.90093196476363,
+     "val_mean": 417.386,
+     "visited_sa": 8942,
+     "train_seconds": 0.006990916037466377
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 375.64567217737044,
+     "val_mean": 380.51,
+     "visited_sa": 11423,
+     "train_seconds": 0.013894083036575466
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 358.22048589795526,
+     "val_mean": 360.782,
+     "visited_sa": 11580,
+     "train_seconds": 0.04209558304864913
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 340.2540058927411,
+     "val_mean": 343.418,
+     "visited_sa": 11591,
+     "train_seconds": 0.1332498750416562
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 327.1174734807228,
+     "val_mean": 329.33,
+     "visited_sa": 11596,
+     "train_seconds": 0.3744918330339715
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.6841075113448,
+     "val_mean": 316.994,
+     "visited_sa": 11597,
+     "train_seconds": 1.2443592911004089
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.4543545067577,
+     "val_mean": 316.702,
+     "visited_sa": 11597,
+     "train_seconds": 3.6632722932263277
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4277761343145,
+     "val_mean": 316.682,
+     "visited_sa": 11597,
+     "train_seconds": 12.482792918453924
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 4,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 462.62832576897983,
+     "val_mean": 464.014,
+     "visited_sa": 6013,
+     "train_seconds": 0.0012853749794885516
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 417.32915979129444,
+     "val_mean": 417.822,
+     "visited_sa": 9006,
+     "train_seconds": 0.005362082971259952
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 382.0986943826352,
+     "val_mean": 385.77,
+     "visited_sa": 11412,
+     "train_seconds": 0.013719999988097697
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 353.08096541274534,
+     "val_mean": 357.338,
+     "visited_sa": 11580,
+     "train_seconds": 0.03896587499184534
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 340.81830163740153,
+     "val_mean": 343.026,
+     "visited_sa": 11596,
+     "train_seconds": 0.12418508296832442
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 331.81788118843065,
+     "val_mean": 333.892,
+     "visited_sa": 11597,
+     "train_seconds": 0.3649522079504095
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 315.81343447126454,
+     "val_mean": 318.456,
+     "visited_sa": 11597,
+     "train_seconds": 1.2135238730115816
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.48715705231587,
+     "val_mean": 316.806,
+     "visited_sa": 11597,
+     "train_seconds": 3.7433456661528908
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4674675411589,
+     "val_mean": 316.796,
+     "visited_sa": 11597,
+     "train_seconds": 12.735903003020212
+    }
+   ]
+  },
+  {
+   "variant": "informed",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 5,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 484.63721910992047,
+     "val_mean": 489.346,
+     "visited_sa": 5857,
+     "train_seconds": 0.0012914579710923135
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 422.03858308478556,
+     "val_mean": 423.026,
+     "visited_sa": 8965,
+     "train_seconds": 0.0039542909362353384
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 381.6635402570073,
+     "val_mean": 387.242,
+     "visited_sa": 11449,
+     "train_seconds": 0.01356229092925787
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 353.80553983552863,
+     "val_mean": 355.978,
+     "visited_sa": 11576,
+     "train_seconds": 0.038601498934440315
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 334.9702998155275,
+     "val_mean": 338.494,
+     "visited_sa": 11587,
+     "train_seconds": 0.12905091588618234
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 322.37328089271847,
+     "val_mean": 325.66,
+     "visited_sa": 11595,
+     "train_seconds": 0.4013366238796152
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.757278731747,
+     "val_mean": 317.196,
+     "visited_sa": 11597,
+     "train_seconds": 1.227795123879332
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.47239197705704,
+     "val_mean": 316.866,
+     "visited_sa": 11597,
+     "train_seconds": 3.7129481220035814
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4545735274279,
+     "val_mean": 316.832,
+     "visited_sa": 11597,
+     "train_seconds": 12.689349249820225
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 1,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 464.64152699192664,
+     "val_mean": 470.974,
+     "visited_sa": 5227,
+     "train_seconds": 0.0012693749740719795
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 401.6989092269389,
+     "val_mean": 407.32,
+     "visited_sa": 7703,
+     "train_seconds": 0.004271582991350442
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 368.40521170457174,
+     "val_mean": 371.074,
+     "visited_sa": 9570,
+     "train_seconds": 0.011349541950039566
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 345.3385157715026,
+     "val_mean": 348.908,
+     "visited_sa": 9632,
+     "train_seconds": 0.03471070894738659
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 347.6430808445426,
+     "val_mean": 350.482,
+     "visited_sa": 9641,
+     "train_seconds": 0.13390608393820003
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 324.87322563805276,
+     "val_mean": 326.454,
+     "visited_sa": 9645,
+     "train_seconds": 0.40164629195351154
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.89707356746464,
+     "val_mean": 317.174,
+     "visited_sa": 9645,
+     "train_seconds": 1.2638150829006918
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.52008084281226,
+     "val_mean": 316.838,
+     "visited_sa": 9645,
+     "train_seconds": 3.7666289149201475
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.517492365225,
+     "val_mean": 316.834,
+     "visited_sa": 9645,
+     "train_seconds": 12.622806704137474
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 2,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 453.16557318331013,
+     "val_mean": 458.002,
+     "visited_sa": 5311,
+     "train_seconds": 0.001247250009328127
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 401.82715529631076,
+     "val_mean": 407.116,
+     "visited_sa": 7797,
+     "train_seconds": 0.003801541985012591
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 371.5141166539367,
+     "val_mean": 375.824,
+     "visited_sa": 9559,
+     "train_seconds": 0.01424720900831744
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 346.0821579638,
+     "val_mean": 348.49,
+     "visited_sa": 9631,
+     "train_seconds": 0.03860241803340614
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 331.8674669505761,
+     "val_mean": 336.112,
+     "visited_sa": 9641,
+     "train_seconds": 0.12972087605157867
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 323.54085100428,
+     "val_mean": 325.864,
+     "visited_sa": 9645,
+     "train_seconds": 0.39262537605827674
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 315.0414567692146,
+     "val_mean": 317.378,
+     "visited_sa": 9645,
+     "train_seconds": 1.2494299170793965
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.49139163039735,
+     "val_mean": 316.718,
+     "visited_sa": 9645,
+     "train_seconds": 3.6726518328650855
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.49139163039735,
+     "val_mean": 316.718,
+     "visited_sa": 9645,
+     "train_seconds": 12.493373122764751
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 3,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 456.2761996342162,
+     "val_mean": 460.464,
+     "visited_sa": 5389,
+     "train_seconds": 0.0016579169896431267
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 413.69783710954954,
+     "val_mean": 418.918,
+     "visited_sa": 7843,
+     "train_seconds": 0.005611833999864757
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 369.9203776186993,
+     "val_mean": 373.322,
+     "visited_sa": 9554,
+     "train_seconds": 0.01258604199392721
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 352.7325855548245,
+     "val_mean": 355.176,
+     "visited_sa": 9629,
+     "train_seconds": 0.044527083984576166
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 340.9944379700637,
+     "val_mean": 343.714,
+     "visited_sa": 9641,
+     "train_seconds": 0.1323386249714531
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 328.87528044550356,
+     "val_mean": 332.054,
+     "visited_sa": 9643,
+     "train_seconds": 0.38732420798623934
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.66142456803186,
+     "val_mean": 317.102,
+     "visited_sa": 9645,
+     "train_seconds": 1.2716471230378374
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.5079010228343,
+     "val_mean": 316.824,
+     "visited_sa": 9645,
+     "train_seconds": 3.7746300799190067
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.48852268667076,
+     "val_mean": 316.788,
+     "visited_sa": 9645,
+     "train_seconds": 12.687618078896776
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 4,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 466.9504093181727,
+     "val_mean": 472.31,
+     "visited_sa": 5255,
+     "train_seconds": 0.0012243750388734043
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 412.24686392478395,
+     "val_mean": 418.038,
+     "visited_sa": 7855,
+     "train_seconds": 0.003812875016592443
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 369.35352370626225,
+     "val_mean": 372.476,
+     "visited_sa": 9557,
+     "train_seconds": 0.012760791985783726
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 346.1546316329276,
+     "val_mean": 350.118,
+     "visited_sa": 9629,
+     "train_seconds": 0.03991295798914507
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 336.538337887321,
+     "val_mean": 339.75,
+     "visited_sa": 9642,
+     "train_seconds": 0.12050204194383696
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 330.0640704956288,
+     "val_mean": 333.356,
+     "visited_sa": 9644,
+     "train_seconds": 0.37185720790876076
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.5500128411286,
+     "val_mean": 316.87,
+     "visited_sa": 9645,
+     "train_seconds": 1.2619622499332763
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.4712657297008,
+     "val_mean": 316.734,
+     "visited_sa": 9645,
+     "train_seconds": 3.7333381249336526
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4712657297008,
+     "val_mean": 316.734,
+     "visited_sa": 9645,
+     "train_seconds": 12.521378587931395
+    }
+   ]
+  },
+  {
+   "variant": "restricted",
+   "power": 0.8,
+   "eps0": 1.0,
+   "seed": 5,
+   "curve": [
+    {
+     "episodes": 1000,
+     "months": 24000,
+     "exact": 458.4165213508132,
+     "val_mean": 459.874,
+     "visited_sa": 5325,
+     "train_seconds": 0.0012804169673472643
+    },
+    {
+     "episodes": 3334,
+     "months": 80016,
+     "exact": 409.62277293250565,
+     "val_mean": 413.784,
+     "visited_sa": 7807,
+     "train_seconds": 0.00517283397493884
+    },
+    {
+     "episodes": 10000,
+     "months": 240000,
+     "exact": 372.19059240175443,
+     "val_mean": 379.404,
+     "visited_sa": 9564,
+     "train_seconds": 0.012146166991442442
+    },
+    {
+     "episodes": 30000,
+     "months": 720000,
+     "exact": 351.2457802385326,
+     "val_mean": 354.998,
+     "visited_sa": 9632,
+     "train_seconds": 0.031583249976392835
+    },
+    {
+     "episodes": 100000,
+     "months": 2400000,
+     "exact": 334.9710836178054,
+     "val_mean": 338.026,
+     "visited_sa": 9640,
+     "train_seconds": 0.12622941698646173
+    },
+    {
+     "episodes": 300000,
+     "months": 7200000,
+     "exact": 325.23181093744455,
+     "val_mean": 328.898,
+     "visited_sa": 9645,
+     "train_seconds": 0.3663244169438258
+    },
+    {
+     "episodes": 1000000,
+     "months": 24000000,
+     "exact": 314.6165818425714,
+     "val_mean": 317.1,
+     "visited_sa": 9645,
+     "train_seconds": 1.2931991259683855
+    },
+    {
+     "episodes": 3000000,
+     "months": 72000000,
+     "exact": 314.52523450942647,
+     "val_mean": 316.89,
+     "visited_sa": 9645,
+     "train_seconds": 3.9748710819985718
+    },
+    {
+     "episodes": 10000000,
+     "months": 240000000,
+     "exact": 314.4859867880321,
+     "val_mean": 316.81,
+     "visited_sa": 9645,
+     "train_seconds": 12.793003248691093
+    }
+   ]
+  }
+ ],
+ "chosen": {
+  "informed": {
+   "power": 0.8,
+   "eps0": 1.0,
+   "val_mean": 316.88
+  },
+  "informed-80k": {
+   "power": 0.8,
+   "eps0": 0.3,
+   "val_mean": 419.416
+  },
+  "restricted": {
+   "power": 0.8,
+   "eps0": 1.0,
+   "val_mean": 316.796
+  },
+  "restricted-80k": {
+   "power": 0.8,
+   "eps0": 1.0,
+   "val_mean": 409.858
+  }
+ }
+}

@@ -1,0 +1,31 @@
+p,K,policy,values,month,scale,mean_total,gap_pct,mean_penalty,J
+0.85,6.0,DP (true model),true,true,,356.7505,0.0,3.834,361.0389017414652
+0.85,6.0,"ignore values, month own",ignore,own,,361.833,1.4246651371196517,20.541,
+0.85,6.0,"relaxed values (s tuned on validation), month own",relax,own,2.0,356.9895,0.06699359916806369,2.184,
+0.85,6.0,"ignore values, month true",ignore,true,,358.48,0.4847925931428243,14.088,
+0.85,6.0,"relaxed values (s tuned on validation), month true",relax,true,1.5,356.7955,0.012613857583954058,3.234,
+0.85,12.0,DP (true model),true,true,,358.0685,0.0,0.396,362.1322789462437
+0.85,12.0,"ignore values, month own",ignore,own,,382.374,6.787946998968097,41.082,
+0.85,12.0,"relaxed values (s tuned on validation), month own",relax,own,2.0,358.0685,0.0,0.396,
+0.85,12.0,"ignore values, month true",ignore,true,,363.358,1.4772313118858627,12.156,
+0.85,12.0,"relaxed values (s tuned on validation), month true",relax,true,2.0,358.0685,0.0,0.396,
+0.85,24.0,DP (true model),true,true,,358.443,0.0,0.744,362.59193949149443
+0.85,24.0,"ignore values, month own",ignore,own,,423.456,18.137611837865443,82.164,
+0.85,24.0,"relaxed values (s tuned on validation), month own",relax,own,2.0,358.443,0.0,0.744,
+0.85,24.0,"ignore values, month true",ignore,true,,372.98,4.055596008291418,20.04,
+0.85,24.0,"relaxed values (s tuned on validation), month true",relax,true,2.0,358.443,0.0,0.744,
+0.95,6.0,DP (true model),true,true,,398.8765,0.0,0.546,405.6175763235431
+0.95,6.0,"ignore values, month own",ignore,own,,412.2555,3.354171027874542,24.36,
+0.95,6.0,"relaxed values (s tuned on validation), month own",relax,own,2.0,398.8765,0.0,0.546,
+0.95,6.0,"ignore values, month true",ignore,true,,403.63,1.1917222498693203,11.724,
+0.95,6.0,"relaxed values (s tuned on validation), month true",relax,true,2.0,398.8765,0.0,0.546,
+0.95,12.0,DP (true model),true,true,,399.299,0.0,0.24,406.11188900479783
+0.95,12.0,"ignore values, month own",ignore,own,,436.6155,9.345502993996991,48.72,
+0.95,12.0,"relaxed values (s tuned on validation), month own",relax,own,3.0,399.299,0.0,0.24,
+0.95,12.0,"ignore values, month true",ignore,true,,415.354,4.020796445771224,23.448,
+0.95,12.0,"relaxed values (s tuned on validation), month true",relax,true,3.0,399.299,0.0,0.24,
+0.95,24.0,DP (true model),true,true,,399.539,0.0,0.48,406.35959887427396
+0.95,24.0,"ignore values, month own",ignore,own,,485.3355,21.47387363936939,97.44,
+0.95,24.0,"relaxed values (s tuned on validation), month own",relax,own,1.5,399.539,0.0,0.48,
+0.95,24.0,"ignore values, month true",ignore,true,,437.688,9.548254363153541,44.736,
+0.95,24.0,"relaxed values (s tuned on validation), month true",relax,true,1.5,399.539,0.0,0.48,

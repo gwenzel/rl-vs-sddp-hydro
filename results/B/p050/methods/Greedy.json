@@ -1,0 +1,29 @@
+{
+ "name": "Greedy",
+ "n": 1000,
+ "mean_total": 575595373.6904099,
+ "se_total": 5201846.211059964,
+ "median_total": 569770340.0299497,
+ "cvar95_total": 931077885.8238527,
+ "mean_op": 576932807.4953688,
+ "mean_terminal": -1337433.8049589426,
+ "mean_unserved": 138732.3136352381,
+ "total_unserved": 138732313.6352381,
+ "frac_any_unserved": 1.0,
+ "mean_min_storage": 47.812016884920645,
+ "mean_end_storage": 5647.239439007937,
+ "mean_track": 243108.52665916117,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 2.9103830456733704e-11,
+  "max_energy_res": 2.9103830456733704e-11,
+  "max_bound_viol": 1.4551915228366852e-11,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "decision_seconds": 5.805552291974891,
+ "decisions": 36000,
+ "information": {
+  "z": false
+ }
+}

@@ -1,0 +1,4 @@
+{"cmd": "train", "seconds": 7072.383750749985, "finished": "Sun Dec  6 01:02:19 2026"}
+{"cmd": "collect", "seconds": 28.682455500005744, "finished": "Sun Dec  6 01:02:48 2026"}
+{"cmd": "figure", "seconds": 0.42187333293259144, "finished": "Sun Dec  6 01:02:49 2026"}
+{"cmd": "figure", "seconds": 0.44190962496213615, "finished": "Sun Dec  6 04:16:43 2026"}

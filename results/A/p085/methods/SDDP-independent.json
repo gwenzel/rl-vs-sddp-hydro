@@ -1,0 +1,52 @@
+{
+ "name": "SDDP-independent",
+ "n": 2000,
+ "mean_total": 342.04952552855633,
+ "se_total": 2.467274134459656,
+ "median_total": 301.0,
+ "cvar95_total": 628.5010375679169,
+ "mean_op": 344.51086006918746,
+ "mean_terminal": -2.4613345406311926,
+ "mean_unserved": 3.756531469640101,
+ "total_unserved": 7513.062939280202,
+ "frac_any_unserved": 0.576,
+ "mean_min_storage": 0.8475926985671017,
+ "mean_end_storage": 2.4613345406311926,
+ "mean_track": 0.0,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 8.881784197001252e-15,
+  "max_energy_res": 9.769962616701378e-15,
+  "max_bound_viol": 5.352607246322805e-11,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "bound": 295.8379366261853,
+ "inmodel_mean": 296.1010127835599,
+ "inmodel_se": 1.131579850608194,
+ "iterations": 300,
+ "status": "iteration_limit",
+ "train_seconds": 35.07053017616272,
+ "decision_seconds": 30.19379997253418,
+ "decisions": 48000,
+ "objective_mismatch_vs_python": 2.2737367544323206e-13,
+ "repair": {
+  "raw_feas": {
+   "max_water_res": 5.3518967035870446e-11,
+   "max_energy_res": 4.8941295460736e-11,
+   "max_bound_viol": 3.04769542935901e-11,
+   "solver_failures": 0,
+   "feasible": true
+  },
+  "raw_mean_total": 342.0495255285555,
+  "repaired_minus_raw_mean": 8.659810646349797e-13,
+  "repaired_minus_raw_max_abs": 4.516778062679805e-10,
+  "max_storage_change": 3.04769542935901e-11,
+  "raw_paths_energy_res_gt_1em3": 0,
+  "repair_lp_seconds": 1.9858709226245992
+ },
+ "information": {
+  "z": false,
+  "past_inflows": false
+ }
+}

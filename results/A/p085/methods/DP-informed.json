@@ -1,0 +1,32 @@
+{
+ "name": "DP-informed",
+ "n": 2000,
+ "mean_total": 341.292,
+ "se_total": 2.4546737216053316,
+ "median_total": 296.0,
+ "cvar95_total": 627.7821782178218,
+ "mean_op": 343.8075,
+ "mean_terminal": -2.5155,
+ "mean_unserved": 3.6705,
+ "total_unserved": 7341.0,
+ "frac_any_unserved": 0.544,
+ "mean_min_storage": 0.9265,
+ "mean_end_storage": 2.5155,
+ "mean_track": 0.0,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 0.0,
+  "max_energy_res": 0.0,
+  "max_bound_viol": 0.0,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "model_value": 345.37122925707126,
+ "grid": 0.25,
+ "decision_seconds": 0.005270124995149672,
+ "decisions": 48000,
+ "information": {
+  "z": true,
+  "past_inflows": false
+ }
+}

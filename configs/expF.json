@@ -1,0 +1,18 @@
+{
+  "exp": "F",
+  "description": "Hidden drought persistence that SDDP's inflow models cannot represent. One reservoir with A's plant data but more storage and a longer horizon. A dry/normal regime with high persistence is NEVER observed by any method. Monthly inflows are discretized gamma laws whose regime means are A's (1 and 3) and whose common standard deviation sets how much they overlap; optionally a flood that is independent of the regime. Every path has 24 months of observed history before the 48 decision months. Pilot only: exact DP of the true model (regime observed: bound; regime hidden, Bayes filter: the optimum) against exact DPs of the fitted inflow models SDDP would train on, each fitted to the same simulated training paths and deployed on the true process. Fixed before any run (2026-12-05).",
+  "system": {"T": 48, "V_max": 30, "v1": 15, "H_max": 3, "G_max": 4, "demand": 6, "c_g": 3, "c_l": 20, "c_terminal": 3, "spill_cost": 0},
+  "system_note": "A's plant data. V_max = 30 is about 13 months of mean inflow (2.0) or 30 months of the dry regime's deficit at h = 2. c_terminal = c_g (the value of water in a normal month) to avoid draining at the end of the 48 months.",
+  "history": 24,
+  "inflow": {"mean": [1.0, 3.0], "sd": [0.75, 1.25, 2.0], "step": 0.5, "cap": 16.0,
+             "flood": [0.0, 0.05], "flood_size": 6.0},
+  "inflow_note": "Regime means are A's (dry 1, normal 3). sd = 0.75 makes one month about as revealing as in A (separation 2.7 sd); 1.25 and 2.0 hide the regime more. The flood (prob 0.05 per month, size 6, both regimes) adds mass that says nothing about the regime. Gamma mass on [x - step/2, x + step/2) goes to grid point x; the tail above cap goes to cap.",
+  "persistence": [0.90, 0.95, 0.98],
+  "dp": {"grid": 0.5, "belief_grid": 201, "ewma_grid": 41, "grid_check": {"belief_grid": 401, "ewma_grid": 81}},
+  "fitted": {"families": ["independent", "markov1", "par1", "par2", "par_ewma", "lattice_ewma"],
+             "alpha": [0.5, 0.75, 0.9, 0.95], "resid_bin": 0.1, "lattice_smoothing": 5.0},
+  "fitted_note": "independent: stagewise-independent marginal. markov1: empirical P(i' | i). par1, par2: OLS AR on inflows with the empirical residual law (state-independent, as SDDP assumes), clipped to [0, cap]. par_ewma: OLS on (i, s) with s = alpha s + (1 - alpha) i, a linear one-extra-state stand-in for a long PAR(p). lattice_ewma: Markov lattice on the EWMA, empirical P(i' | s node), smoothed toward the marginal with weight lattice_smoothing. alpha per family and the family itself are chosen on validation.",
+  "scenarios": {"train": 2000, "val": 1000, "test": 5000, "seed_base": {"train": 71, "val": 72, "test": 73}},
+  "seed_note": "seed = 1000 * seed_base + case index (0..17).",
+  "gate": {"gap_pct": 5.0, "note": "Run SDDP.jl and SAC only in cases where the validation-chosen fitted model is at least 5% above the hidden-regime optimum on the test set (about twice SAC's error in A, 1.6-4.0%)."}
+}

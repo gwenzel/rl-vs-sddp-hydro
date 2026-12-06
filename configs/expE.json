@@ -1,0 +1,89 @@
+{
+  "exp": "E",
+  "description": "Experiment A plus a reliability criterion: the probability that storage ends some month of the 24-month horizon below the security level Y is at most eps (a joint chance constraint). The objective is A's expected cost. System, inflow process and test set are Experiment A's.",
+  "threshold": 3.0,
+  "eps": [
+    0.05,
+    0.1
+  ],
+  "eps_note": "5%: the level of Brazil's deficit-risk planning criterion; 10% for sensitivity. Fixed before any run.",
+  "persistence": [
+    0.85,
+    0.95
+  ],
+  "grid": 0.05,
+  "tune_set": {
+    "paths": 5000,
+    "seed": 44
+  },
+  "tune_note": "Knobs (multiplier mu, penalty s) are chosen on a separate tuning set of the same process; results are on A's test set.",
+  "exact_mu": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    100,
+    150,
+    200,
+    300,
+    500,
+    1000,
+    2000
+  ],
+  "penalty_s": [
+    0.5,
+    0.71,
+    1,
+    1.41,
+    2,
+    2.83,
+    4,
+    5.66,
+    8,
+    11.3,
+    16,
+    22.6,
+    32,
+    45.3,
+    64,
+    90.5,
+    128,
+    181,
+    256
+  ],
+  "hard_s": 1000,
+  "mip_s": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "mip_mu": [
+    20,
+    40,
+    60,
+    80,
+    120,
+    200,
+    500,
+    1000
+  ],
+  "deficit_check_mu": 10000,
+  "min_release": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "min_release_note": "Required release each month (environmental flow or downstream rights), or all the water if less: 0, 25% and 50% of the mean inflow (2). Added after the rmin = 0 pilot, to test whether the gap opens when storage cannot always be held above Y; levels fixed before running them.",
+  "mip_note": "mip_s and mip_mu were extended (from s <= 32, mu <= 120) after the rmin runs, where risk at s = 32 is 13% and the optimal multipliers reach 262 (a coverage fix; mu = 10 dropped, never chosen)."
+}

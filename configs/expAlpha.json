@@ -1,0 +1,10 @@
+{
+  "exp": "alpha",
+  "description": "SAC entropy-coefficient sweep on Experiment A. Every run is an A final run (same system, scenario sets, (lam, lr) chosen in results/A/<p>/rl_selection.json, steps, reward scale, seeds) with SAC's entropy coefficient alpha fixed instead of learned. The baseline is A's reported runs with the same seeds (alpha = 'auto', learned toward target entropy -1). Fixed before any run.",
+  "persistence": [0.85, 0.95],
+  "variants": ["informed", "restricted"],
+  "ent_coef": [0.0, 0.001, 0.003, 0.01, 0.03, 0.1, 0.3],
+  "seeds": [1, 2, 3],
+  "smoke": {"steps": 2500, "eval_every": 2500, "ent_coef": [0.0, 0.1], "seeds": [1]},
+  "notes": "alpha multiplies the entropy bonus in the scaled reward (stage cost / reward_scale = 10, so about -1.4 per month at p = 0.85). In A's reported runs the learned alpha at the selected checkpoint was 0.03-0.08 (p = 0.5-0.95), which this grid brackets by a decade on each side; alpha = 0 removes the entropy term (the actor is still stochastic through its learned log-std, but nothing rewards keeping it wide). p = 0.85 and 0.95 are where the regime signal matters and where RL-informed lost most to RL-restricted."
+}

@@ -1,0 +1,32 @@
+{
+ "name": "DP-independent",
+ "n": 2000,
+ "mean_total": 342.0225,
+ "se_total": 2.464719642948091,
+ "median_total": 301.0,
+ "cvar95_total": 627.990099009901,
+ "mean_op": 344.4725,
+ "mean_terminal": -2.45,
+ "mean_unserved": 3.751,
+ "total_unserved": 7502.0,
+ "frac_any_unserved": 0.5725,
+ "mean_min_storage": 0.846,
+ "mean_end_storage": 2.45,
+ "mean_track": 0.0,
+ "failures": 0,
+ "feas": {
+  "max_water_res": 0.0,
+  "max_energy_res": 0.0,
+  "max_bound_viol": 0.0,
+  "solver_failures": 0,
+  "feasible": true
+ },
+ "model_value": 295.8793900951758,
+ "grid": 0.25,
+ "decision_seconds": 0.005218958016484976,
+ "decisions": 48000,
+ "information": {
+  "z": false,
+  "past_inflows": false
+ }
+}
