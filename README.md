@@ -1,6 +1,8 @@
 # Does a persistent-drought signal help? RL versus SDDP for hydrothermal scheduling
 
 Code, data and results behind the MIT 6.7920 (Reinforcement Learning, Fall 2026) final project presentation.
+The full write-up is [`report/report.pdf`](report/report.pdf) (22 pages: main body, then appendices on setup,
+additional results including convergence in training time, SAC, and reproducibility).
 
 **Question.** Dry years come in runs. Can a reinforcement-learning policy learn when to save reservoir water during
 persistent dry spells as well as stochastic dual dynamic programming (SDDP), when both see the same information?
@@ -74,6 +76,7 @@ scripts/          run.py (A and B pipeline), run_c.py, run_c_long.py, run_d.py, 
                   run_alpha.py (SAC temperature sweep), convergence.py (SDDP vs SAC in training time),
                   crosscheck.py (Python vs Julia stage LP; MSPPy 3-stage optimum), slide scripts
 tests/            correctness tests (DP, stage LP, evaluator, environments, head effect, pilots, tabular Q)
+report/report.pdf the report (PDF only)
 data/brazil/      four-subsystem Brazilian hydrothermal data from MSPPy's hydro_thermal example
 results/          saved summaries: <exp>/summary.csv, summary.md, paired.csv, rl_seeds.csv, per-method JSON,
                   SDDP cuts for C, convergence curves, pilot tables, inflow-energy series for the motivation slide
