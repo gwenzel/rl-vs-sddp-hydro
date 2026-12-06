@@ -87,7 +87,7 @@ def bars(ax):
 
 
 LABEL_AT = {"A": dict(sddp=(25, 0.012, "left"), sac=(378, 7.0, "right")),
-            "B": dict(sddp=(150, 0.012, "right"), sac=(355, 150.0, "right"))}
+            "B": dict(sddp=(160, 0.012, "left"), sac=(355, 150.0, "right"))}
 
 
 def race(ax, exp, main, title, ylabel=False):
@@ -102,12 +102,13 @@ def race(ax, exp, main, title, ylabel=False):
     med = r.groupby("budget")[["train_seconds", "gap_pct"]].median().sort_index()
     band = r.groupby("budget").agg(t=("train_seconds", "median"), a=("gap_pct", "min"), b=("gap_pct", "max")).sort_index()
     ax.fill_between(band.t, np.maximum(band.a, lo), np.maximum(band.b, lo), color=AQUA, alpha=0.18, lw=0, zorder=1)
-    ax.plot(s.train_seconds, np.maximum(s.gap_pct, lo), color=BLUE, lw=2.8, zorder=4)
+    ax.plot(s.train_seconds + s.compile_seconds, np.maximum(s.gap_pct, lo), color=BLUE, lw=2.8, zorder=4)
+    ax.plot(s.train_seconds, np.maximum(s.gap_pct, lo), color=BLUE, lw=1.2, ls=":", alpha=0.6, zorder=3)
     ax.plot(med.train_seconds, np.maximum(med.gap_pct, lo), color=AQUA, lw=2.8, zorder=4)
     fs, fg = s.iloc[-1], med.iloc[-1]
     sg = "<0.01%" if fs.gap_pct < lo else f"{fs.gap_pct:.2f}%"
     (sx, sy, sha), (gx, gy, gha) = LABEL_AT[exp]["sddp"], LABEL_AT[exp]["sac"]
-    ax.text(sx, sy, f"SDDP {sg}\nafter {fs.train_seconds:.0f} s", fontsize=11, color=BLUE, ha=sha, va="bottom",
+    ax.text(sx, sy, f"SDDP {sg}\nafter {fs.train_seconds + fs.compile_seconds:.0f} s", fontsize=11, color=BLUE, ha=sha, va="bottom",
             fontweight="bold")
     ax.text(gx, gy, f"SAC {fg.gap_pct:.1f}%\nafter {fg.train_seconds:.0f} s", fontsize=11, color=AQUA, ha=gha,
             va="bottom", fontweight="bold")
@@ -136,7 +137,7 @@ def lt_result():
     axes[0].legend([plt.Rectangle((0, 0), 1, 1, color=BLUE), plt.Rectangle((0, 0), 1, 1, color=AQUA)],
                    ["SDDP", "SAC (RL)"], loc="upper left", fontsize=11, ncol=1, handlelength=1.2, borderaxespad=0.2)
     fig.text(0.005, 0.01, "Same information and held-out paths. Best known policy: exact DP (A, C), SDDP (B). "
-             "A, C at persistence 0.85; B fitted (0.961); C at the strongest head effect. Time: one CPU thread each; "
+             "A, C at persistence 0.85; B fitted (0.961); C at the strongest head effect. Time: one CPU thread each, SDDP incl. its ~4 s compile; "
              "SAC band = 5 seeds.", fontsize=8, color=MUTED)
     fig.tight_layout(rect=(0, 0.04, 1, 1), w_pad=1.6)
     for ext in ("png", "pdf"):

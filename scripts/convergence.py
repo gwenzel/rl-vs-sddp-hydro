@@ -4,12 +4,17 @@
   python scripts/convergence.py sac-time --exp A|B   one SAC run (primary persistence, seed 1, selected
                                          configuration) to re-time SAC; the logged runs shared the machine with an
                                          unrelated job, so their wall times are inflated (setup, Compute)
+  python scripts/convergence.py sac-early   SAC's first eval_every steps again (every case, seed and selected
+                                         configuration) with extra validation points before the first logged one
+                                         (EARLY); results/convergence/sac_early.csv
   python scripts/convergence.py collect  results/convergence/{curves,time_to_gap}.csv
 
 Both methods are scored the same way: the policy's mean total cost on the validation paths, from the common
 evaluator. SDDP's dispatch is re-dispatched through the common stage LP exactly as in run.py's score_sddp. SAC's
-curve is its logged validation curve (results/<exp>/<p>/rl_curves.json); its training time excludes validation time
-and is multiplied by the experiment's re-timing factor (sac-time), because the logged runs shared the machine.
+curve is its logged validation curve (results/<exp>/<p>/rl_curves.json) plus the points before its first logged one
+(sac-early); its training time excludes validation time and is multiplied by the experiment's re-timing factor
+(sac-time), because the logged runs shared the machine. Run `sddp --workers 1` and `sac-time` alone on the machine
+(other load inflates both clocks, by about 2x when these were first run); SDDP's points carry Julia's compile time (compile_seconds), which the figures add.
 The reference in A is the informed DP on the same validation paths; in B, where no DP exists, it is SDDP-informed's
 final (1,500-iteration) policy on the same validation paths. SDDP's bound is measured against the DP optimum (A) or
 the best lower bound found by any run, SDDP or a separate batch-learning SDDP run, BL-SDDP (B; results/bl_sddp/bound_trace.csv keeps only the best bound;
@@ -43,6 +48,9 @@ OUT = ROOT / "results" / "convergence"
 CHECKPOINTS = {"A": [1, 2, 3, 5, 7, 10, 15, 20, 30, 50, 75, 100, 150, 200, 300],
                "B": [1, 2, 5, 10, 20, 50, 100, 200, 300, 500, 750, 1000, 1250, 1500]}
 GAPS = [10.0, 5.0, 2.0, 1.0]
+# Extra SAC validation points before the first logged one (eval_every: 5,000 steps in A, 10,000 in B). The run stops
+# at eval_every, whose point must reproduce the logged one (same seed and configuration, single-threaded torch).
+EARLY = {"A": [500, 1000, 2000, 2500, 3000, 4000], "B": [500, 1000, 2000, 3000, 5000, 7500]}
 
 
 def cmd_sddp(workers: int) -> None:
@@ -92,6 +100,39 @@ def cmd_sac_time(exp: str) -> None:
           f"best val {meta['best_val']:.4f} at {meta['best_step']}")
 
 
+def _sac_early_job(job):
+    import os
+    os.environ.setdefault("OMP_NUM_THREADS", "1")
+    from rlsddp.rl import train_sac
+    from run import reward_scale
+    exp, p, sd, sel = job
+    cfg = load_cfg(exp)
+    s, pr, sc = load_case(exp, p)
+    every = int(cfg["rl"]["eval_every"])
+    out = WORK / "convergence" / "sac_early" / f"{exp}_{pkey(p)}_seed{sd}"
+    meta = train_sac(s, sc["train"], sc["val"], True, sel["lam"], sel["lr"], every, sd, out, every,
+                     reward_scale(exp, p, cfg), eval_at=EARLY[exp])
+    return [dict(exp=exp, p=pkey(p), seed=sd, step=c["step"], val_mean=c["val_mean_total"],
+                 train_seconds_raw=c["train"]) for c in meta["curve"]]
+
+
+def cmd_sac_early(workers: int) -> None:
+    jobs = []
+    for exp in ("A", "B"):
+        cfg = load_cfg(exp)
+        for p in cfg["persistence"]:
+            sel = json.loads((rdir(exp, p) / "rl_selection.json").read_text())["informed"]["chosen"]
+            jobs += [(exp, p, sd, sel) for sd in cfg["rl"]["seeds"]]
+    rows = []
+    with cf.ProcessPoolExecutor(workers) as ex:
+        for job, r in zip(jobs, ex.map(_sac_early_job, jobs)):
+            rows += r
+            print(f"{job[0]} {pkey(job[1])} seed {job[2]}: {len(r)} points, last {r[-1]['val_mean']:.6g} at "
+                  f"step {r[-1]['step']} ({r[-1]['train_seconds_raw']:.0f} s)", flush=True)
+    OUT.mkdir(parents=True, exist_ok=True)
+    pd.DataFrame(rows).to_csv(OUT / "sac_early.csv", index=False)
+
+
 def score_dispatch(s, scen, X):
     """run.score_sddp's repair: SDDP's storage decisions, re-dispatched by the common stage LP (exact tracking)."""
     lp = StageLP(s, 1.5 * s.max_marginal_cost())
@@ -108,6 +149,7 @@ def score_dispatch(s, scen, X):
 
 def cmd_collect() -> None:
     rows, refs, factors = [], {}, {}
+    early = pd.read_csv(OUT / "sac_early.csv")
     for exp in ("A", "B"):
         cfg = load_cfg(exp)
         # Re-timing factor: the same SAC run (seed 1, selected configuration, primary persistence) trained again on a
@@ -134,7 +176,8 @@ def cmd_collect() -> None:
                 X = np.fromfile(sm["file"], dtype=np.float64).reshape(sm["shape"])
                 m, feas = score_dispatch(s, val, X)
                 sddp.append(dict(exp=exp, p=pkey(p), method="SDDP-informed", seed=1, budget=c["iteration"],
-                                 train_seconds=c["train_seconds"], val_mean=m, feasible=feas, bound=c["bound"]))
+                                 train_seconds=c["train_seconds"], val_mean=m, feasible=feas, bound=c["bound"],
+                                 compile_seconds=out["compile_seconds"], source="checkpoint"))
             rows += sddp
             if exp == "B":
                 # No DP in B, and the 300 validation paths' mean lies below SDDP's bound (an expected cost), so the
@@ -159,8 +202,22 @@ def cmd_collect() -> None:
                     logged = e["wall"] - k * per_eval
                     rows.append(dict(exp=exp, p=pkey(p), method="RL-informed", seed=sd, budget=e["step"],
                                      train_seconds=logged * factors[exp]["factor"], train_seconds_logged=logged,
-                                     val_mean=e["val_mean_total"], feasible=True, bound=np.nan))
-    df = pd.DataFrame(rows)
+                                     val_mean=e["val_mean_total"], feasible=True, bound=np.nan, compile_seconds=0.0,
+                                     source="logged"))
+                # points before the first logged one (sac-early: same seed and configuration, reproduces the first
+                # logged point exactly); their times are scaled so the first logged point keeps its re-timed time
+                er = early[(early.exp == exp) & (early.p == pkey(p)) & (early.seed == sd)].sort_values("step")
+                first = cv[0]
+                anchor = er[er.step == first["step"]].iloc[0]
+                assert abs(anchor.val_mean / first["val_mean_total"] - 1) < 1e-9, (exp, p, sd)
+                scale = (first["wall"] * factors[exp]["factor"]) / anchor.train_seconds_raw
+                for e in er[er.step < first["step"]].itertuples():
+                    rows.append(dict(exp=exp, p=pkey(p), method="RL-informed", seed=sd, budget=e.step,
+                                     train_seconds=e.train_seconds_raw * scale, train_seconds_logged=np.nan,
+                                     val_mean=e.val_mean, feasible=True, bound=np.nan, compile_seconds=0.0,
+                                     source="early_rerun"))
+    df = pd.DataFrame(rows).sort_values(["exp", "p", "method", "seed", "budget"], kind="stable",
+                                       key=lambda c: c.map({"A": 0, "B": 1}) if c.name == "exp" else c)
     df["ref"] = [refs[(e, p)]["ref"] for e, p in zip(df.exp, df.p)]
     df["gap_pct"] = 100 * (df.val_mean / df.ref - 1)
     df["ref_bound"] = [refs[(e, p)]["ref_bound"] for e, p in zip(df.exp, df.p)]
@@ -179,6 +236,7 @@ def cmd_collect() -> None:
             sd = d[d.method == "SDDP-informed"].sort_values("budget")
             hit = sd[sd.gap_pct <= g]
             row["sddp_seconds"] = float(hit.train_seconds.iloc[0]) if len(hit) else np.nan
+            row["sddp_seconds_with_compile"] = row["sddp_seconds"] + float(sd.compile_seconds.iloc[0])
             row["sddp_iterations"] = int(hit.budget.iloc[0]) if len(hit) else np.nan
             times, steps = [], []
             for _, ds in d[d.method == "RL-informed"].groupby("seed"):
@@ -206,8 +264,9 @@ def cmd_collect() -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["sddp", "sac-time", "collect"])
+    ap.add_argument("cmd", choices=["sddp", "sac-time", "sac-early", "collect"])
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--exp", default="A")
     a = ap.parse_args()
-    {"sddp": lambda: cmd_sddp(a.workers), "sac-time": lambda: cmd_sac_time(a.exp), "collect": cmd_collect}[a.cmd]()
+    {"sddp": lambda: cmd_sddp(a.workers), "sac-time": lambda: cmd_sac_time(a.exp),
+     "sac-early": lambda: cmd_sac_early(a.workers), "collect": cmd_collect}[a.cmd]()

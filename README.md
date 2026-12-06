@@ -20,7 +20,7 @@ dry/normal regime z, a two-state Markov chain with persistence p = P(stay)) and 
 |---|---|
 | **A**, synthetic single reservoir, p = 0.5 ... 0.95 | SDDP with the signal matches exact DP. SAC with it is 1.0-4.0% above the optimum. The signal is worth at most 0.3%, because inflows already reveal the regime. |
 | **B**, four-subsystem Brazilian data, our fitted regime model (p = 0.961) | The signal is worth 11.5% to SDDP. SAC ends 21.7% above SDDP (10.9% at p = 0.5). |
-| **Time**, A and B | SDDP reaches SAC's final quality 12-42 times sooner. |
+| **Time**, A and B | SDDP reaches SAC's final quality 19-49 times sooner, counting Julia's ~4 s compile. SAC starts fair (5-8% above the optimum in A before any training) but then improves slowly. |
 | **Tabular Q** on A | With 240M months the informed table reaches the optimum (within 0.13%); at SAC's 80k months both tables are 21-33% above it. The gap comes from the learner, not the problem. |
 | **SAC temperature** on A | Fixing the entropy coefficient anywhere from 0 to 0.3 moves SAC less than the spread across seeds. |
 | **C**, A plus a nonconvex head effect (efficiency 1 - a empty to 1 + a full) | At a = 0.4, SAC is 6.2% / 7.0% above the optimum (p = 0.85 / 0.95). SDDP with a tuned constant efficiency is 16% / 20% above, but SDDP that uses the actual efficiency each month is 1.9% / 4.8% above. |
@@ -112,8 +112,9 @@ for E in A B; do
   python scripts/run.py --exp $E collect
 done
 for S in sddp rl-tune rl-final collect decompose convexity; do OMP_NUM_THREADS=1 python scripts/run_c.py $S; done   # C, about 2.5 h
-python scripts/convergence.py sddp                 # SDDP vs SAC in time, about 9 min
-python scripts/convergence.py sac-time --exp A; python scripts/convergence.py sac-time --exp B
+python scripts/convergence.py sddp --workers 1     # SDDP vs SAC in time, one run at a time, about 15 min
+python scripts/convergence.py sac-time --exp A; python scripts/convergence.py sac-time --exp B   # alone on the machine
+python scripts/convergence.py sac-early --workers 2 # SAC's first 5k / 10k steps again, scored from step 500
 python scripts/convergence.py collect
 OMP_NUM_THREADS=1 python scripts/run_alpha.py train --workers 9; python scripts/run_alpha.py collect   # about 2 h
 for S in run_c_long run_d run_e run_f; do python scripts/$S.py pilot; done   # pilots (exact DPs)
@@ -144,5 +145,9 @@ Each script's docstring lists its sub-commands.
   MWmonth) in every region.
 - **Motivation slide**: Chile's annual inflow energy was read from a chart in CNE (2021), Informe Técnico Art. 163
   LGSE, p. 10; Brazil's is the MSPPy record (1931-1999) and ONS open data (2000-2025). Both are in `results/*.csv`.
+- **Timing** in the convergence figure: every SDDP run and one SAC run per experiment were timed alone on the
+  machine (earlier runs that shared it were about 2x slower). The other SAC runs' logged times are scaled by that
+  re-timing factor, and their points before step 5,000 (A) / 10,000 (B) come from reruns that reproduce the logged
+  costs exactly. SDDP's time includes Julia's one-off compile (about 4 s); the dotted line leaves it out.
 - **B's lower bound** in the convergence figure uses the best bound found by any run, including a batch-learning
   SDDP variant whose code is not part of this repository; `results/bl_sddp/bound_trace.csv` keeps only that bound.

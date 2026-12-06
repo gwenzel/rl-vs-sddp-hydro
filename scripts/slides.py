@@ -530,6 +530,7 @@ def slide_convergence():
     """SDDP vs SAC on one clock: % above the best known policy (same validation paths) against training time.
     Bold: primary persistence; thin: the other levels. Band: SAC seed range at the primary level."""
     d = pd.read_csv(RES / "convergence" / "curves.csv")
+    cs = d.compile_seconds.max()                                  # Julia's one-off compile, same in every run
     panels = [("A", "p085", ["p050", "p070", "p095"], "A  ·  Synthetic single reservoir",
                "Reference: exact DP optimum.  Bold: persistence 0.85; thin: 0.5, 0.7, 0.95"),
               ("B", "pfit", ["p050"], "B  ·  Brazil, four regions",
@@ -549,7 +550,11 @@ def slide_convergence():
             r = e[e.method == "RL-informed"]
             med = r.groupby("budget")[["train_seconds", "gap_pct"]].median().sort_index()
             kw = dict(lw=3.0, zorder=4) if bold else dict(lw=1.3, alpha=0.45, zorder=2)
-            ax.plot(s.train_seconds, np.maximum(s.gap_pct, lo), color=COL["SDDP-informed"], **kw)
+            st = s.train_seconds + s.compile_seconds                 # SDDP's clock includes Julia's one-off compile
+            ax.plot(st, np.maximum(s.gap_pct, lo), color=COL["SDDP-informed"], **kw)
+            if bold:
+                ax.plot(s.train_seconds, np.maximum(s.gap_pct, lo), color=COL["SDDP-informed"], lw=1.4, ls=":",
+                        alpha=0.6, zorder=3)
             ax.plot(med.train_seconds, np.maximum(med.gap_pct, lo), color=COL["RL-informed"], **kw)
             if bold:
                 band = r.groupby("budget").agg(t=("train_seconds", "median"), a=("gap_pct", "min"),
@@ -558,8 +563,9 @@ def slide_convergence():
                                 alpha=0.18, lw=0, zorder=1)
                 # direct labels: where each method stands at the end of its budget (text in ink)
                 fs, fg = s.iloc[-1], med.iloc[-1]
+                fst = fs.train_seconds + fs.compile_seconds
                 sg = "below 0.01%" if fs.gap_pct < lo else f"{fs.gap_pct:.1g}%"
-                ax.annotate(f"SDDP: {sg}\nafter {fs.train_seconds:.0f} s", (fs.train_seconds, max(fs.gap_pct, lo)),
+                ax.annotate(f"SDDP: {sg}\nafter {fst:.0f} s", (fst, max(fs.gap_pct, lo)),
                             xytext=(12, -10), textcoords="offset points", fontsize=12, color=INK, va="center")
                 ax.annotate(f"SAC: {fg.gap_pct:.1f}%\nafter {fg.train_seconds:.0f} s", (fg.train_seconds, fg.gap_pct),
                             xytext=(8, 2), textcoords="offset points", fontsize=12, color=INK, va="bottom",
@@ -567,7 +573,8 @@ def slide_convergence():
                 hit = s[s.gap_pct <= 1.0]
                 if len(hit):
                     h = hit.iloc[0]
-                    ax.annotate(f"SDDP within 1%\nafter {h.train_seconds:.2g} s", (h.train_seconds, 1.0),
+                    ht = h.train_seconds + h.compile_seconds
+                    ax.annotate(f"SDDP within 1%\nafter {ht:.2g} s", (ht, 1.0),
                                 xytext=(-14, -46), textcoords="offset points", fontsize=11, color=INK2, ha="right",
                                 arrowprops=dict(arrowstyle="-", color=INK2, lw=0.9))
         ax.axhline(1.0, color=MUTED, lw=1.0, ls=":", zorder=0)
@@ -582,12 +589,14 @@ def slide_convergence():
         ax.text(0, 1.02, sub, transform=ax.transAxes, fontsize=11.5, color=INK2)
     axes[0].set_ylabel("Cost above best known policy (%)\nlog scale, lower is better", fontsize=12)
     handles = [plt.Line2D([], [], color=COL["SDDP-informed"], lw=3, label="SDDP, with regime signal"),
+               plt.Line2D([], [], color=COL["SDDP-informed"], lw=1.4, ls=":", alpha=0.6,
+                          label=f"SDDP without its one-off ~{cs:.0f} s compile"),
                plt.Line2D([], [], color=COL["RL-informed"], lw=3, label="SAC, with regime signal (median of 5 seeds)"),
                plt.Rectangle((0, 0), 1, 1, color=COL["RL-informed"], alpha=0.18, lw=0, label="SAC seed range")]
-    fig.legend(handles=handles, loc="lower center", ncol=3, fontsize=12, bbox_to_anchor=(0.5, 0.05),
+    fig.legend(handles=handles, loc="lower center", ncol=4, fontsize=12, bbox_to_anchor=(0.5, 0.05),
                handlelength=2.4, columnspacing=2.4)
     fig.text(0.5, 0.008, "Mean total cost on the validation paths, same paths for both methods. Same machine, one CPU "
-             "thread each; SDDP excludes Julia's one-off ~9 s compile. Values below 0.01% drawn at 0.01%.",
+             f"thread each; SDDP includes Julia's one-off ~{cs:.0f} s compile. Values below 0.01% drawn at 0.01%.",
              ha="center", va="bottom", fontsize=10, color=MUTED)
     fig.tight_layout(rect=(0, 0.12, 1, 1), w_pad=3)
     for ext in ("png", "pdf"):

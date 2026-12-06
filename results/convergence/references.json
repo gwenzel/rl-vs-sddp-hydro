@@ -5,55 +5,55 @@
    "ref_kind": "DP-informed, same validation paths",
    "ref_bound": 295.8793900951758,
    "ref_bound_kind": "DP optimum (model)",
-   "sddp_compile_seconds": 8.82386302947998
+   "sddp_compile_seconds": 4.021785020828247
   },
   "A_p070": {
    "ref": 316.638,
    "ref_kind": "DP-informed, same validation paths",
    "ref_bound": 314.3763603196119,
    "ref_bound_kind": "DP optimum (model)",
-   "sddp_compile_seconds": 8.824240922927856
+   "sddp_compile_seconds": 3.8876869678497314
   },
   "A_p085": {
    "ref": 347.088,
    "ref_kind": "DP-informed, same validation paths",
    "ref_bound": 345.37122925707126,
    "ref_bound_kind": "DP optimum (model)",
-   "sddp_compile_seconds": 8.905444145202637
+   "sddp_compile_seconds": 3.883929967880249
   },
   "A_p095": {
    "ref": 386.318,
    "ref_kind": "DP-informed, same validation paths",
    "ref_bound": 394.2914695025183,
    "ref_bound_kind": "DP optimum (model)",
-   "sddp_compile_seconds": 8.90162706375122
+   "sddp_compile_seconds": 3.873905897140503
   },
   "B_pfit": {
    "ref": 87287027.55225696,
    "ref_kind": "SDDP-informed final policy, same validation paths",
    "ref_bound": 90535372.44851168,
    "ref_bound_kind": "best lower bound found (SDDP-informed and BL-SDDP runs, results/bl_sddp)",
-   "sddp_compile_seconds": 9.035172939300537
+   "sddp_compile_seconds": 4.037912130355835
   },
   "B_p050": {
    "ref": 76676496.78404744,
    "ref_kind": "SDDP-informed final policy, same validation paths",
    "ref_bound": 78463811.07097651,
    "ref_bound_kind": "best lower bound found (SDDP-informed and BL-SDDP runs, results/bl_sddp)",
-   "sddp_compile_seconds": 9.187249898910522
+   "sddp_compile_seconds": 4.081043004989624
   }
  },
  "sac_time_factors": {
   "A": {
-   "factor": 0.44624509783539834,
-   "rerun_train_seconds": 379.74039974901825,
+   "factor": 0.2139204437940851,
+   "rerun_train_seconds": 182.03950079204515,
    "logged_train_seconds": 850.9682270819903,
    "rerun_best_val": 352.4026294964552,
    "logged_best_val": 352.4026294964552
   },
   "B": {
-   "factor": 0.25558904778712954,
-   "rerun_train_seconds": 354.16964216681663,
+   "factor": 0.20659269848943915,
+   "rerun_train_seconds": 286.2754203741206,
    "logged_train_seconds": 1385.6996034579352,
    "rerun_best_val": 105808542.73964296,
    "logged_best_val": 105808542.73964296

@@ -105,7 +105,9 @@ def evaluate_sac(model, sys, scen, obs_fn, lam, informed, name="SAC"):
 
 
 def train_sac(sys: System, train: dict, val: dict, informed: bool, lam: float, lr: float, steps: int, seed: int,
-              outdir: Path, eval_every: int, reward_scale: float, hp: dict | None = None) -> dict:
+              outdir: Path, eval_every: int, reward_scale: float, hp: dict | None = None,
+              eval_at: list[int] | None = None) -> dict:
+    """eval_at: extra steps at which to score the policy on the validation paths (besides every eval_every)."""
     import torch
     from stable_baselines3 import SAC
     from stable_baselines3.common.callbacks import BaseCallback
@@ -134,7 +136,7 @@ def train_sac(sys: System, train: dict, val: dict, informed: bool, lam: float, l
         m = float(ev["per_path"]["total"].mean())
         curve.append(dict(step=step, val_mean_total=m, val_unserved=float(ev["per_path"]["unserved"].mean()),
                           val_track=float(ev["per_path"]["track_mean"].mean()), alpha=ent_coef_value(model),
-                          wall=time.perf_counter() - t_start))
+                          wall=time.perf_counter() - t_start, train=te - t_start - eval_seconds[0]))
         if m < best["val"]:
             best.update(val=m, step=step)
             model.save(outdir / "best")
@@ -142,10 +144,11 @@ def train_sac(sys: System, train: dict, val: dict, informed: bool, lam: float, l
 
     class CB(BaseCallback):
         def _on_step(self) -> bool:
-            if self.num_timesteps % eval_every == 0:
+            if self.num_timesteps % eval_every == 0 or self.num_timesteps in extra:
                 do_eval(self.num_timesteps)
             return True
 
+    extra = set(eval_at or ())
     model.learn(total_timesteps=steps, callback=CB())
     if not curve or curve[-1]["step"] != steps:
         do_eval(steps)
